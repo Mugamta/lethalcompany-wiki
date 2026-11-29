@@ -47,33 +47,34 @@ u = 0~1 무작위 − 행운 × 1.5   (0~1로 자름)
 
 ### 가구별 행운 값
 
-게임 에셋(`UnlockablesList`)에서 읽은 값입니다. 행운 0인 가구(순간이동기, 옷 등)는 뺐습니다.
+게임 에셋(`UnlockablesList`, 가격은 `TerminalNode.itemCost`)에서 읽은 값입니다. 행운 0인 물품(순간이동기, 옷 등)은 뺐습니다.
+전체 가격표와 상점 진열 규칙은 [함선 강화·장식](index.md#함선-강화장식)에 있습니다.
 
-| 가구 | 영어 이름 | 행운 |
-|---|---|--:|
-| 디스코 볼 | Disco Ball | 0.06 |
-| 텔레비전 | Television | 0.02 |
-| 샤워 부스 | Shower | 0.015 |
-| 잭오랜턴 | JackOLantern | 0.012 |
-| 전기의자 | Electric chair | 0.012 |
-| 변기 | Toilet | 0.01 |
-| 전자레인지 | Microwave | 0.01 |
-| 냉장고 | Fridge | 0.01 |
-| 소파 의자 | Sofa chair | 0.008 |
-| 개집 | Dog house | 0.007 |
-| 금붕어 | Goldfish | 0.006 |
-| 고전 그림 | Classic painting | 0.006 |
-| 아늑한 조명 | Cozy lights | 0.005 |
-| 레코드 플레이어 | Record player | 0.005 |
-| 로맨틱한 테이블 | Romantic table | 0.005 |
-| 테이블 | Table | 0.004 |
-| 역방향 순간이동기 | Inverse Teleporter | 0.004 |
-| 웰컴 매트 | Welcome mat | 0.003 |
-| 인형 파자마 맨 | Plushie pajama man | 0.003 |
-| 시끄러운 경적 | Loud horn | 0.0025 |
-| **신호 해석기** | **Signal translator** | **−0.012** |
+| 가구 | 영어 이름 | 가격 | 행운 |
+|---|---|--:|--:|
+| 디스코 볼 | Disco Ball | 150 | 0.06 |
+| 텔레비전 | Television | 130 | 0.02 |
+| 샤워 부스 | Shower | 180 | 0.015 |
+| 잭오랜턴 | JackOLantern | 50 | 0.012 |
+| 전기의자 | Electric chair | 140 | 0.012 |
+| 변기 | Toilet | 150 | 0.01 |
+| 전자레인지 | Microwave | 80 | 0.01 |
+| 냉장고 | Fridge | 150 | 0.01 |
+| 소파 의자 | Sofa chair | 150 | 0.008 |
+| 개집 | Dog house | 80 | 0.007 |
+| 금붕어 | Goldfish | 50 | 0.006 |
+| 고전 그림 | Classic painting | 400 | 0.006 |
+| 아늑한 조명 | Cozy lights | 140 | 0.005 |
+| 레코드 플레이어 | Record player | 120 | 0.005 |
+| 로맨틱한 테이블 | Romantic table | 120 | 0.005 |
+| 테이블 | Table | 70 | 0.004 |
+| 역방향 순간이동기 | Inverse Teleporter | 425 | 0.004 |
+| 웰컴 매트 | Welcome mat | 40 | 0.003 |
+| 인형 파자마 맨 | Plushie pajama man | 100 | 0.003 |
+| 시끄러운 경적 | Loud horn | 100 | 0.0025 |
+| **신호 해석기** | **Signal translator** | **255** | **−0.012** |
 
-- 위 가구를 전부 놓아도(신호 해석기 제외) 합은 약 **0.21**입니다.
+- 위 가구를 전부 놓아도(신호 해석기 제외) 합은 약 **0.21**입니다. 가격 합은 2,825입니다.
 - 신호 해석기만 행운이 **음수**입니다. 할당량이 더 오릅니다.
 
 ### 효과 크기
