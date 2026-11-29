@@ -117,6 +117,8 @@ nav:
           - TZP 흡입제: items/tzp-inhalant.md
           - 잽건: items/zap-gun.md
           - 제트팩: items/jetpack.md
+      - 차량:
+          - 크루저: items/cruiser.md
   - 생명체:
       - creatures/index.md
       - 감지·추격: creatures/detection.md
