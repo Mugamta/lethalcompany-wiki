@@ -8,7 +8,7 @@
 <div class="grid cards" markdown>
 
 - :material-rocket-launch: **[함선](ship/index.md)**
-  모니터, 단말기, 배터리 충전기, 문 유압장치, 순간이동기, 상점 아이템
+  모니터, 단말기, 배터리 충전기, 문 유압장치, 순간이동기, 회사 매입률·할당량·해고, 배송
 - :material-earth: **[위성](moons/index.md)**
   위성별 몬스터 희귀도·파워·시간대별 스폰 확률, 폐기물 목록, 스폰 규칙
 - :material-weather-lightning-rainy: **[기상](weather/index.md)**
@@ -22,7 +22,7 @@
 - :material-waves: **[환경 요소](environment/index.md)**
   늪, 물(익사), 벼락, 은폐 수풀, 무너지는 다리
 - :material-account-hard-hat: **[플레이어](player/index.md)**
-  체력, 스태미나, 이동속도, 하루 끝 칭호, 포자 감염
+  체력, 낙하 피해, 스태미나, 이동속도, 정신 불안, 스캔, 하루 끝 칭호, 포자 감염
 
 </div>
 
