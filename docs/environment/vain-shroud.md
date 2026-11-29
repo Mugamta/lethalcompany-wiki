@@ -7,6 +7,7 @@
 - 행성마다 `SelectableLevel.moldSpreadIterations`(세이브에 저장).
 - 하루가 지날 때 `StartOfRound.SetPlanetsMold`(호스트, `Random(seed + 32)`):
     - 단계 > 0: `Next(0,100) < Clamp(15 − (int)(luck × 100))`이면 +2~7, 아니면 +2~3. **매일 무조건 자랍니다**(안 간 행성도).
+        - luck은 장식 가구의 [행운](../ship/economy.md#행운-장식-가구) 합입니다. 0.01 미만이면 효과가 없습니다.
     - 단계 0: 새로 생길 확률 — 오늘 간 행성 3%(할당량 3회 이상 4.5%), 다른 S+/A 행성 1.5%, 나머지 2.2%. 시작 +1~5 / +1~2.
 - 남은 수풀을 **전부 베면** `CheckIfAllSporesDestroyed`가 단계를 0으로 초기화합니다.
 
