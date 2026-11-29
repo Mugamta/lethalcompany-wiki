@@ -22,7 +22,7 @@
 - :material-waves: **[환경 요소](environment/index.md)**
   늪, 물(익사), 벼락, 은폐 수풀, 무너지는 다리
 - :material-account-hard-hat: **[플레이어](player/index.md)**
-  체력, 낙하 피해, 스태미나, 이동속도, 정신 불안, 스캔, 하루 끝 칭호, 포자 감염
+  체력, 낙하 피해, 맵 밖 추락, 스태미나, 이동속도, 정신 불안, 스캔, 채팅, 하루 끝 칭호, 포자 감염
 
 </div>
 
