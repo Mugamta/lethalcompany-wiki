@@ -47,7 +47,7 @@
 | **[광대](jester.md)** (Jester) | 불가 | 즉사 | — | 5 · 튀어나온 뒤 0→18 | 3 | 1 |
 | **[늪지 점액괴어](gunkfish.md)** (Backwater Gunkfish) | 4* | — | — | 0 → 5.5 · 위장 해제 돌진 | 0.5 | 6 |
 | **[벙커 거미](bunker-spider.md)** (Bunker Spider) | 5 | 90 | 1초 | 4.25~5.04 | 2 | 1 |
-| **[브래컨](bracken.md)** (Bracken) | 5 | 즉사 | — | 몰래 4~9 · 분노 3→12 | 3 | 1 |
+| **[브래컨](bracken.md)** (Bracken) | 5 | 즉사 | — | 몰래 6 · 시체 운반 4~9 · 분노 3→12 | 3 | 1 |
 | **[비축 벌레](hoarding-bug.md)** (Hoarding Bug) | 3 | 30 (화났을 때) | 0.5초 | 6 · 분노 18 | 1 | 10 |
 | **[시체 증식종](cadaver-growths.md)** (Cadaver Growths) | 불가 | 감염 | — | 0 (고정) | 2 | 1 |
 | **[맨이터](maneater.md)** (Maneater) | 5 | 즉사 | — | 아기 2.5~6.25 · 성체 6 | 2 | 1 |
@@ -58,7 +58,7 @@
 | **[집사](butler.md)** (Butler) | 8 | 10 · 기습 100 | 0.25초 | 3.5 · 추격 8.5 · 기습 최대 12.5 | 2 | 7 |
 | **[코일헤드](coil-head.md)** (Coil-Head) | 불가 | 90 | 0.2초 | 14.5 (안 볼 때) | 1 | 5 |
 | **[포자 도마뱀](spore-lizard.md)** (Spore Lizard) | 불가 | 20 | 1초 | 4 · 도망 최대 12 | 1 | 2 |
-| **[하이그로디어](hygrodere.md)** (Hygrodere) | 3 | 35 | 0.25초 | 0.5 → 최대 3 | 1 | 2 |
+| **[하이그로디어](hygrodere.md)** (Hygrodere) | 3 | 35 | 0.25초 | 0.5 · 얌전할 때 최대 3 | 1 | 2 |
 | **[호두까기 인형](nutcracker.md)** (Nutcracker) | 5 | 발차기 즉사 · 산탄총 100/40/20 | — | 5.5 · 조준 2.25 · 추격 7 | 1 | 10 |
 
 ### 외부
