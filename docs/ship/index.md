@@ -66,6 +66,48 @@
     - 0.4초마다 다시 계산하고, 경로를 못 찾으면 2초마다 다시 시도합니다.
 - 지도는 초당 20번 그립니다(씬 값). 모니터는 버튼으로 끄고 켤 수 있습니다.
 
+### 몬스터 점 크기
+
+몬스터는 지도에 빨간 점(`MapDot`, 구체)으로 보입니다. 점의 크기는 몬스터마다 다르고, 몸집과 꼭 맞지는 않습니다.
+
+- 값은 위에서 본 점의 **지름(m)**입니다. 프리팹의 크기를 부모까지 곱해 계산했습니다(에셋 값).
+- 지도 카메라는 위에서 내려다보며, 화면 세로가 **60m**입니다(직교 크기 30).
+- 비교: 플레이어 점 **1.65**
+
+| 몬스터 | 지름 (m) |
+|---|--:|
+| [육지 레비아탄](../creatures/earth-leviathan.md) | 8.31 |
+| [숲지기](../creatures/forest-keeper.md) | 2.71 |
+| [올드 버드](../creatures/old-bird.md) | 2.50 |
+| [하이그로디어](../creatures/hygrodere.md) | 2.25 |
+| [눈 없는 개](../creatures/eyeless-dog.md) | 2.08 |
+| [가면 쓴 사람](../creatures/masked.md) | 1.65 (플레이어 점) |
+| [시체꽃](../creatures/cadaver-bloom.md) | 1.65 (플레이어 점) |
+| [개코 매](../creatures/baboon-hawk.md) | 1.52 |
+| [포자 도마뱀](../creatures/spore-lizard.md) | 1.51 |
+| [썸퍼](../creatures/thumper.md) | 1.37 |
+| [납치범 여우](../creatures/kidnapper-fox.md) | 1.25 |
+| [광대](../creatures/jester.md) | 1.19 |
+| [브래컨](../creatures/bracken.md) | 1.19 |
+| [이발사](../creatures/barber.md) | 1.19 |
+| [올가미 벼룩](../creatures/snare-flea.md) | 1.19 |
+| [코일헤드](../creatures/coil-head.md) | 1.19 |
+| [거대 딱따구리](../creatures/giant-sapsucker.md) | 1.12 |
+| [집사](../creatures/butler.md) | 1.09 |
+| [맨이터](../creatures/maneater.md) | 성체 1.01 · 아기 0.39 |
+| [벙커 거미](../creatures/bunker-spider.md) | 0.92 |
+| [비축 벌레](../creatures/hoarding-bug.md) | 0.92 |
+| [호두까기 인형](../creatures/nutcracker.md) | 0.90 |
+| [늪지 점액괴어](../creatures/gunkfish.md) | 0.63 |
+| [페이오파](../creatures/feiopar.md) | 0.47 |
+| [튤립 뱀](../creatures/tulip-snake.md) | 0.38 |
+| [만티코일](../creatures/manticoil.md) | 약 0.37 |
+
+- **안 보임**: [유령 소녀](../creatures/ghost-girl.md), [시체 증식종](../creatures/cadaver-growths.md), [회로 벌](../creatures/circuit-bees.md), [위장 말벌](../creatures/mask-hornets.md), [배회 메뚜기](../creatures/roaming-locust.md). 프리팹에 지도 점이 없습니다.
+- **가면 쓴 사람·시체꽃**은 빨간 점이 아니라 플레이어와 똑같은 점(재질 `MapDot`, 방향 표시 포함)을 씁니다. 지도만 보고는 사람과 구별하기 어렵습니다.
+- **맨이터**는 아기와 성체 모델에 점이 따로 있어, 자라면 점이 커집니다.
+- **만티코일**의 점은 몸통 뼈에 붙어 있어, 날갯짓·자세에 따라 조금 달라집니다.
+
 ## 단말기 (터미널)
 
 명령을 쳐서 위성 이동, 상점 구매, 함선 장치 조작을 합니다.
