@@ -186,3 +186,40 @@
 .md-grid {
   max-width: 80rem;
 }
+
+/* ── 생명체 문서: 등장 확률 칸·시간 곡선 그래프 (scripts/creature_spawn_odds.py) ── */
+.md-typeset {
+  --lc-s1: #257de0;
+  --lc-cell: 37, 125, 224;
+}
+[data-md-color-scheme="slate"] .md-typeset {
+  --lc-s1: #338ced;
+  --lc-cell: 51, 140, 237;
+}
+/* 확률 칸: 진하기 = 확률. 숫자는 글자로 그대로 보인다 */
+.md-typeset .lc-heat {
+  display: inline-block;
+  min-width: 3.2em;
+  padding: 0.1em 0.4em;
+  border-radius: 4px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+  background: rgba(var(--lc-cell), calc(var(--p, 0) * 0.85));
+}
+/* 시간 곡선 그래프 */
+.md-typeset .lc-curve {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  margin: 0.6em 0 1em;
+}
+.lc-curve .lc-curve__grid { stroke: var(--md-default-fg-color--lightest); stroke-width: 1; }
+.lc-curve .lc-curve__base { stroke: var(--md-default-fg-color--lighter); stroke-width: 1; stroke-dasharray: 4 3; }
+.lc-curve .lc-curve__tick { fill: var(--md-default-fg-color--light); font-size: 13px; }
+.lc-curve .lc-curve__note { fill: var(--md-default-fg-color--light); font-size: 13px; }
+.lc-curve .lc-curve__leave { stroke: var(--md-default-fg-color--light); stroke-width: 1; stroke-dasharray: 3 3; }
+.lc-curve .lc-curve__line { fill: none; stroke: var(--lc-s1); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.lc-curve .lc-curve__dot { fill: var(--lc-s1); stroke: var(--md-default-bg-color); stroke-width: 2; }
+.lc-curve .lc-curve__hit { fill: transparent; }
+.lc-curve .lc-curve__pt:hover .lc-curve__dot { r: 6; }

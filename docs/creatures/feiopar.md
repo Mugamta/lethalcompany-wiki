@@ -77,22 +77,42 @@
 - 노리는 중에는 다른 사람이 **8m** 넘게 더 가까워야 대상이 바뀝니다(나무를 고를 때는 4m).
 - 뭉쳐 다니면 [플레이어 위협도](detection.md#플레이어-위협도)가 오릅니다(12m 안 사람마다 +1). 페이오파를 보고 있는 사람의 위협도가 높으면 더 잘 놀랍니다.
 
-## 등장 위성
+## 등장 확률
 
-숫자는 **희귀도**(뽑기 가중치)입니다. 표에 없는 위성에는 나오지 않습니다.
+- **하루 동안**: 그날 한 마리 이상 나올 확률입니다. 마감 첫날(D-3) ~ 마감날(D-0) 범위이며, 마감이 가까울수록 높습니다.
+- **한 번 뽑을 때**: 외부 몬스터를 한 마리 뽑을 때 이 몬스터가 나올 확률입니다. (희귀도 × [시간 곡선](#시간대)) 시각에 따라 달라지면 범위로 적었습니다.
+- 몬스터를 죽이지 않았다고 보고 계산했습니다. 계산 방법은 [시간대별 기대 스폰](../moons/forecast.md#계산-방법)에 있습니다.
+- 표에 없는 위성에는 나오지 않습니다.
 
-| 위성 | 희귀도 |
-|---|--:|
-| [보우](../moons/vow.md) | 100 |
-| [마치](../moons/march.md) | 28 |
+| 위성 | 하루 동안 | 하루 동안 (일식) | 한 번 뽑을 때 | 희귀도 |
+|---|--:|--:|--:|--:|
+| [보우](../moons/vow.md) | 74 ~ 78% | 81 ~ 82% | 42 ~ 52% | 100 |
+| [마치](../moons/march.md) | 51 ~ 59% | 67% | 14 ~ 18% | 28 |
+
+### 시각별로 이미 나왔을 확률
+
+그 시각의 스폰 배치까지 한 마리 이상 나왔을 확률입니다. 색이 진할수록 높습니다. (일식 아님, 마감 첫날(D-3) 기준)
+
+| 위성 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| [보우](../moons/vow.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.28">8%</span> | <span class="lc-heat" style="--p:0.53">28%</span> | <span class="lc-heat" style="--p:0.73">53%</span> | <span class="lc-heat" style="--p:0.81">66%</span> | <span class="lc-heat" style="--p:0.86">74%</span> |
+| [마치](../moons/march.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.17">3%</span> | <span class="lc-heat" style="--p:0.41">17%</span> | <span class="lc-heat" style="--p:0.61">37%</span> | <span class="lc-heat" style="--p:0.72">51%</span> |
+
+시각은 스폰 배치의 곡선 시각이라 실제로 나오는 시각과 조금 다릅니다. ([그래프 읽는 법](../moons/forecast.md#그래프-읽는-법))
 
 ## 시간대
 
-그 시각의 희귀도에 곱하는 값입니다. (1 = 그대로, 0 = 안 나옴) 자세한 설명은 [생명체](index.md#시간대)에 있습니다.
+그 시각에 희귀도가 몇 %로 적용되는지입니다. (100% = 그대로, 0% = 안 나옴) 자세한 설명은 [생명체](index.md#시간대)에 있습니다.
 
-| 06시 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 |
-|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 1.15 | 1.13 | 1.12 | 1.10 | 1.08 | 1.07 | 1.05 | 1.03 | 0.96 |
+가장 높을 때 **115%**(06시)로 평소보다 더 잘 뽑힙니다. 늦을수록 낮아져 22시에는 **96%**입니다.
+
+<svg class="lc-curve" viewBox="0 0 560 210" role="img" aria-label="시간 곡선: 6시 115%, 8시 113%, 10시 112%, 12시 110%, 14시 108%, 16시 107%, 18시 105%, 20시 103%, 22시 96%"><line class="lc-curve__grid" x1="46" x2="544" y1="176.0" y2="176.0"/><text class="lc-curve__tick" x="40" y="180.0" text-anchor="end">0%</text><line class="lc-curve__grid" x1="46" x2="544" y1="108.5" y2="108.5"/><text class="lc-curve__tick" x="40" y="112.5" text-anchor="end">50%</text><line class="lc-curve__base" x1="46" x2="544" y1="41.0" y2="41.0"/><text class="lc-curve__tick" x="40" y="45.0" text-anchor="end">100%</text><text class="lc-curve__tick" x="46.0" y="198" text-anchor="middle">06시</text><text class="lc-curve__tick" x="108.2" y="198" text-anchor="middle">08시</text><text class="lc-curve__tick" x="170.5" y="198" text-anchor="middle">10시</text><text class="lc-curve__tick" x="232.8" y="198" text-anchor="middle">12시</text><text class="lc-curve__tick" x="295.0" y="198" text-anchor="middle">14시</text><text class="lc-curve__tick" x="357.2" y="198" text-anchor="middle">16시</text><text class="lc-curve__tick" x="419.5" y="198" text-anchor="middle">18시</text><text class="lc-curve__tick" x="481.8" y="198" text-anchor="middle">20시</text><text class="lc-curve__tick" x="544.0" y="198" text-anchor="middle">22시</text><polyline class="lc-curve__line" points="46.0,20.8 108.2,23.5 170.5,24.8 232.8,27.5 295.0,30.2 357.2,31.5 419.5,34.2 481.8,36.9 544.0,46.4"/><g class="lc-curve__pt"><title>06시: 115%</title><circle class="lc-curve__hit" cx="46.0" cy="20.8" r="11"/><circle class="lc-curve__dot" cx="46.0" cy="20.8" r="4"/></g><g class="lc-curve__pt"><title>08시: 113%</title><circle class="lc-curve__hit" cx="108.2" cy="23.5" r="11"/><circle class="lc-curve__dot" cx="108.2" cy="23.5" r="4"/></g><g class="lc-curve__pt"><title>10시: 112%</title><circle class="lc-curve__hit" cx="170.5" cy="24.8" r="11"/><circle class="lc-curve__dot" cx="170.5" cy="24.8" r="4"/></g><g class="lc-curve__pt"><title>12시: 110%</title><circle class="lc-curve__hit" cx="232.8" cy="27.5" r="11"/><circle class="lc-curve__dot" cx="232.8" cy="27.5" r="4"/></g><g class="lc-curve__pt"><title>14시: 108%</title><circle class="lc-curve__hit" cx="295.0" cy="30.2" r="11"/><circle class="lc-curve__dot" cx="295.0" cy="30.2" r="4"/></g><g class="lc-curve__pt"><title>16시: 107%</title><circle class="lc-curve__hit" cx="357.2" cy="31.5" r="11"/><circle class="lc-curve__dot" cx="357.2" cy="31.5" r="4"/></g><g class="lc-curve__pt"><title>18시: 105%</title><circle class="lc-curve__hit" cx="419.5" cy="34.2" r="11"/><circle class="lc-curve__dot" cx="419.5" cy="34.2" r="4"/></g><g class="lc-curve__pt"><title>20시: 103%</title><circle class="lc-curve__hit" cx="481.8" cy="36.9" r="11"/><circle class="lc-curve__dot" cx="481.8" cy="36.9" r="4"/></g><g class="lc-curve__pt"><title>22시: 96%</title><circle class="lc-curve__hit" cx="544.0" cy="46.4" r="11"/><circle class="lc-curve__dot" cx="544.0" cy="46.4" r="4"/></g></svg>
+
+??? note "시각별 값"
+
+    | 06시 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 |
+    |--:|--:|--:|--:|--:|--:|--:|--:|--:|
+    | 115% | 113% | 112% | 110% | 108% | 107% | 105% | 103% | 96% |
 
 ## 관련 문서
 

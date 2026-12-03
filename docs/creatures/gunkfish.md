@@ -46,30 +46,58 @@
 - 숨을 곳·도망칠 곳은 **가장 가까운 사람** 기준으로 정합니다. 다른 사람이 4m 넘게 더 가까워야 바뀝니다.
 - 위장한 채 30초가 지나면, 가장 가까운 사람도 30m 넘게 떨어져 있을 때만 자리를 옮깁니다.
 
-## 등장 위성
+## 등장 확률
 
-숫자는 **희귀도**(뽑기 가중치)입니다. 표에 없는 위성에는 나오지 않습니다.
+- **하루 동안**: 그날 한 마리 이상 나올 확률입니다. 마감 첫날(D-3) ~ 마감날(D-0) 범위이며, 마감이 가까울수록 높습니다.
+- **한 번 뽑을 때**: 실내 몬스터를 한 마리 뽑을 때 이 몬스터가 나올 확률입니다. (희귀도 × [시간 곡선](#시간대)) 시각에 따라 달라지면 범위로 적었습니다.
+- 몬스터를 죽이지 않았다고 보고 계산했습니다. 계산 방법은 [시간대별 기대 스폰](../moons/forecast.md#계산-방법)에 있습니다.
+- 표에 없는 위성에는 나오지 않습니다.
 
-| 위성 | 희귀도 |
-|---|--:|
-| [마치](../moons/march.md) | 65 |
-| [타이탄](../moons/titan.md) | 57 |
-| [아터피스](../moons/artifice.md) | 49 |
-| [보우](../moons/vow.md) | 19 |
-| [애더먼스](../moons/adamance.md) | 17 |
-| [오펜스](../moons/offense.md) | 16 |
-| [어슈어런스](../moons/assurance.md) | 10 |
-| [렌드](../moons/rend.md) | 8 |
-| [익스페리멘테이션](../moons/experimentation.md) | 2 |
-| [다인](../moons/dine.md) | 2 |
+| 위성 | 하루 동안 | 하루 동안 (일식) | 한 번 뽑을 때 | 희귀도 |
+|---|--:|--:|--:|--:|
+| [마치](../moons/march.md) | 86 ~ 87% | 88% | 15 ~ 19% | 65 |
+| [타이탄](../moons/titan.md) | 76% | 76 ~ 77% | 8 ~ 10% | 57 |
+| [오펜스](../moons/offense.md) | 46 ~ 47% | 48 ~ 49% | 6 ~ 7% | 16 |
+| [애더먼스](../moons/adamance.md) | 38 ~ 39% | 44% | 3% | 17 |
+| [아터피스](../moons/artifice.md) | 28 ~ 31% | 34% | 3 ~ 4% | 49 |
+| [보우](../moons/vow.md) | 26 ~ 27% | 28 ~ 29% | 4 ~ 6% | 19 |
+| [어슈어런스](../moons/assurance.md) | 13 ~ 14% | 14% | 2 ~ 3% | 10 |
+| [렌드](../moons/rend.md) | 13 ~ 14% | 15 ~ 16% | 1 ~ 2% | 8 |
+| [다인](../moons/dine.md) | 9 ~ 11% | 16% | 1 ~ 2% | 2 |
+| [익스페리멘테이션](../moons/experimentation.md) | 3% | 3 ~ 4% | 0 ~ 1% | 2 |
+
+### 시각별로 이미 나왔을 확률
+
+그 시각의 스폰 배치까지 한 마리 이상 나왔을 확률입니다. 색이 진할수록 높습니다. (일식 아님, 마감 첫날(D-3) 기준)
+
+| 위성 | 06시 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
+| [마치](../moons/march.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.10">1%</span> | <span class="lc-heat" style="--p:0.25">6%</span> | <span class="lc-heat" style="--p:0.44">20%</span> | <span class="lc-heat" style="--p:0.65">42%</span> | <span class="lc-heat" style="--p:0.82">67%</span> | <span class="lc-heat" style="--p:0.91">83%</span> | <span class="lc-heat" style="--p:0.93">86%</span> | <span class="lc-heat" style="--p:0.93">86%</span> |
+| [타이탄](../moons/titan.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.26">7%</span> | <span class="lc-heat" style="--p:0.48">23%</span> | <span class="lc-heat" style="--p:0.66">44%</span> | <span class="lc-heat" style="--p:0.81">65%</span> | <span class="lc-heat" style="--p:0.87">76%</span> | <span class="lc-heat" style="--p:0.87">76%</span> | <span class="lc-heat" style="--p:0.87">76%</span> | <span class="lc-heat" style="--p:0.87">76%</span> |
+| [오펜스](../moons/offense.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.13">2%</span> | <span class="lc-heat" style="--p:0.32">10%</span> | <span class="lc-heat" style="--p:0.51">26%</span> | <span class="lc-heat" style="--p:0.64">41%</span> | <span class="lc-heat" style="--p:0.68">46%</span> | <span class="lc-heat" style="--p:0.68">46%</span> | <span class="lc-heat" style="--p:0.68">46%</span> |
+| [애더먼스](../moons/adamance.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.04">1% 미만</span> | <span class="lc-heat" style="--p:0.12">2%</span> | <span class="lc-heat" style="--p:0.27">7%</span> | <span class="lc-heat" style="--p:0.60">36%</span> | <span class="lc-heat" style="--p:0.62">38%</span> |
+| [아터피스](../moons/artifice.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.08">1%</span> | <span class="lc-heat" style="--p:0.15">2%</span> | <span class="lc-heat" style="--p:0.22">5%</span> | <span class="lc-heat" style="--p:0.32">10%</span> | <span class="lc-heat" style="--p:0.42">17%</span> | <span class="lc-heat" style="--p:0.48">23%</span> | <span class="lc-heat" style="--p:0.53">28%</span> |
+| [보우](../moons/vow.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.10">1%</span> | <span class="lc-heat" style="--p:0.20">4%</span> | <span class="lc-heat" style="--p:0.33">11%</span> | <span class="lc-heat" style="--p:0.49">24%</span> | <span class="lc-heat" style="--p:0.51">26%</span> | <span class="lc-heat" style="--p:0.51">26%</span> | <span class="lc-heat" style="--p:0.51">26%</span> |
+| [어슈어런스](../moons/assurance.md) | <span class="lc-heat" style="--p:0.11">1%</span> | <span class="lc-heat" style="--p:0.17">3%</span> | <span class="lc-heat" style="--p:0.23">5%</span> | <span class="lc-heat" style="--p:0.28">8%</span> | <span class="lc-heat" style="--p:0.31">10%</span> | <span class="lc-heat" style="--p:0.34">12%</span> | <span class="lc-heat" style="--p:0.36">13%</span> | <span class="lc-heat" style="--p:0.36">13%</span> | <span class="lc-heat" style="--p:0.36">13%</span> |
+| [렌드](../moons/rend.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.03">1% 미만</span> | <span class="lc-heat" style="--p:0.09">1%</span> | <span class="lc-heat" style="--p:0.17">3%</span> | <span class="lc-heat" style="--p:0.23">5%</span> | <span class="lc-heat" style="--p:0.29">8%</span> | <span class="lc-heat" style="--p:0.34">11%</span> | <span class="lc-heat" style="--p:0.35">13%</span> | <span class="lc-heat" style="--p:0.36">13%</span> |
+| [다인](../moons/dine.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.10">1%</span> | <span class="lc-heat" style="--p:0.13">2%</span> | <span class="lc-heat" style="--p:0.17">3%</span> | <span class="lc-heat" style="--p:0.20">4%</span> | <span class="lc-heat" style="--p:0.27">7%</span> | <span class="lc-heat" style="--p:0.29">9%</span> | <span class="lc-heat" style="--p:0.30">9%</span> | <span class="lc-heat" style="--p:0.30">9%</span> |
+| [익스페리멘테이션](../moons/experimentation.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.03">1% 미만</span> | <span class="lc-heat" style="--p:0.09">1%</span> | <span class="lc-heat" style="--p:0.15">2%</span> | <span class="lc-heat" style="--p:0.17">3%</span> | <span class="lc-heat" style="--p:0.18">3%</span> | <span class="lc-heat" style="--p:0.18">3%</span> | <span class="lc-heat" style="--p:0.18">3%</span> | <span class="lc-heat" style="--p:0.18">3%</span> |
+
+시각은 스폰 배치의 곡선 시각이라 실제로 나오는 시각과 조금 다릅니다. ([그래프 읽는 법](../moons/forecast.md#그래프-읽는-법))
 
 ## 시간대
 
-그 시각의 희귀도에 곱하는 값입니다. (1 = 그대로, 0 = 안 나옴) 자세한 설명은 [생명체](index.md#시간대)에 있습니다.
+그 시각에 희귀도가 몇 %로 적용되는지입니다. (100% = 그대로, 0% = 안 나옴) 자세한 설명은 [생명체](index.md#시간대)에 있습니다.
 
-| 06시 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 |
-|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 1.00 | 1.00 | 1.00 | 1.00 | 0.99 | 0.97 | 0.95 | 0.90 | 0.82 |
+늦을수록 낮아져 22시에는 **82%**입니다.
+
+<svg class="lc-curve" viewBox="0 0 560 210" role="img" aria-label="시간 곡선: 6시 100%, 8시 100%, 10시 100%, 12시 100%, 14시 99%, 16시 97%, 18시 95%, 20시 90%, 22시 82%"><line class="lc-curve__grid" x1="46" x2="544" y1="176.0" y2="176.0"/><text class="lc-curve__tick" x="40" y="180.0" text-anchor="end">0%</text><line class="lc-curve__grid" x1="46" x2="544" y1="95.0" y2="95.0"/><text class="lc-curve__tick" x="40" y="99.0" text-anchor="end">50%</text><line class="lc-curve__base" x1="46" x2="544" y1="14.0" y2="14.0"/><text class="lc-curve__tick" x="40" y="18.0" text-anchor="end">100%</text><text class="lc-curve__tick" x="46.0" y="198" text-anchor="middle">06시</text><text class="lc-curve__tick" x="108.2" y="198" text-anchor="middle">08시</text><text class="lc-curve__tick" x="170.5" y="198" text-anchor="middle">10시</text><text class="lc-curve__tick" x="232.8" y="198" text-anchor="middle">12시</text><text class="lc-curve__tick" x="295.0" y="198" text-anchor="middle">14시</text><text class="lc-curve__tick" x="357.2" y="198" text-anchor="middle">16시</text><text class="lc-curve__tick" x="419.5" y="198" text-anchor="middle">18시</text><text class="lc-curve__tick" x="481.8" y="198" text-anchor="middle">20시</text><text class="lc-curve__tick" x="544.0" y="198" text-anchor="middle">22시</text><polyline class="lc-curve__line" points="46.0,14.0 108.2,14.0 170.5,14.0 232.8,14.0 295.0,15.6 357.2,18.9 419.5,22.1 481.8,30.2 544.0,43.2"/><g class="lc-curve__pt"><title>06시: 100%</title><circle class="lc-curve__hit" cx="46.0" cy="14.0" r="11"/><circle class="lc-curve__dot" cx="46.0" cy="14.0" r="4"/></g><g class="lc-curve__pt"><title>08시: 100%</title><circle class="lc-curve__hit" cx="108.2" cy="14.0" r="11"/><circle class="lc-curve__dot" cx="108.2" cy="14.0" r="4"/></g><g class="lc-curve__pt"><title>10시: 100%</title><circle class="lc-curve__hit" cx="170.5" cy="14.0" r="11"/><circle class="lc-curve__dot" cx="170.5" cy="14.0" r="4"/></g><g class="lc-curve__pt"><title>12시: 100%</title><circle class="lc-curve__hit" cx="232.8" cy="14.0" r="11"/><circle class="lc-curve__dot" cx="232.8" cy="14.0" r="4"/></g><g class="lc-curve__pt"><title>14시: 99%</title><circle class="lc-curve__hit" cx="295.0" cy="15.6" r="11"/><circle class="lc-curve__dot" cx="295.0" cy="15.6" r="4"/></g><g class="lc-curve__pt"><title>16시: 97%</title><circle class="lc-curve__hit" cx="357.2" cy="18.9" r="11"/><circle class="lc-curve__dot" cx="357.2" cy="18.9" r="4"/></g><g class="lc-curve__pt"><title>18시: 95%</title><circle class="lc-curve__hit" cx="419.5" cy="22.1" r="11"/><circle class="lc-curve__dot" cx="419.5" cy="22.1" r="4"/></g><g class="lc-curve__pt"><title>20시: 90%</title><circle class="lc-curve__hit" cx="481.8" cy="30.2" r="11"/><circle class="lc-curve__dot" cx="481.8" cy="30.2" r="4"/></g><g class="lc-curve__pt"><title>22시: 82%</title><circle class="lc-curve__hit" cx="544.0" cy="43.2" r="11"/><circle class="lc-curve__dot" cx="544.0" cy="43.2" r="4"/></g></svg>
+
+??? note "시각별 값"
+
+    | 06시 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 |
+    |--:|--:|--:|--:|--:|--:|--:|--:|--:|
+    | 100% | 100% | 100% | 100% | 99% | 97% | 95% | 90% | 82% |
 
 ## 관련 문서
 

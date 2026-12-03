@@ -150,55 +150,56 @@
 - **[시체꽃](cadaver-bloom.md)** (Cadaver Bloom): 시체 증식종 감염자가 터지면 생김
 - **[위장 말벌](mask-hornets.md)** (Mask Hornets): 집사가 죽으면 나와서 추격
 
-## 등장 위성
+## 등장 확률
 
-숫자는 그 위성에서의 **희귀도**(뽑기 가중치)입니다. 클수록 자주 뽑힙니다. 빈칸은 안 나옵니다.
+그 위성에서 **하루 동안 한 마리 이상 나올 확률**입니다. 색이 진할수록 높고, 빈칸은 안 나옵니다.
 
-- 위성 이름은 앞 두 글자로 줄였습니다. (익스 = 익스페리멘테이션, 오펜 = 오펜스, 타이 = 타이탄, 엠브 = 엠브리온 등)
-- 시간대별 확률은 각 [위성](../moons/index.md) 문서에 있습니다.
+- 실내·외부는 일식 아님, 마감 첫날(D-3) 기준입니다. 마감이 가깝거나 일식이면 더 높습니다.
+- 몬스터를 죽이지 않았다고 보고 계산했습니다. ([시간대별 기대 스폰](../moons/forecast.md#계산-방법))
+- 희귀도와 시각별 뽑힐 확률은 각 몬스터 문서와 [위성](../moons/index.md) 문서에 있습니다.
 
 ### 실내 {#등장-실내}
 
 | 몬스터 | 익스 | 어슈 | 보우 | 오펜 | 마치 | 애더 | 렌드 | 다인 | 타이 | 아터 | 엠브 |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 가면 쓴 사람 (Masked) |  |  |  |  |  | 2 | 25 |  | 32 | 89 |  |
-| 광대 (Jester) |  |  |  |  | 1 | 1 | 60 | 6 | 71 | 92 |  |
-| 늪지 점액괴어 (Backwater Gunkfish) | 2 | 10 | 19 | 16 | 65 | 17 | 8 | 2 | 57 | 49 |  |
-| 벙커 거미 (Bunker Spider) | 58 | 69 | 40 | 46 | 64 | 61 | 43 | 4 | 59 | 100 | 23 |
-| 브래컨 (Bracken) | 13 | 14 | 80 | 3 | 47 | 33 | 51 | 9 | 62 | 100 | 3 |
-| 비축 벌레 (Hoarding Bug) | 28 | 78 | 63 | 16 | 36 | 41 |  | 7 | 38 | 95 | 86 |
-| 시체 증식종 (Cadaver Growths) |  |  |  |  |  | 200 | 6 | 12 |  | 34 |  |
-| 맨이터 (Maneater) |  | 15 | 53 | 7 | 9 | 5 |  | 2 |  | 14 |  |
-| 썸퍼 (Thumper) | 16 | 24 | 9 | 54 | 66 | 27 |  | 3 | 54 | 92 | 30 |
-| 올가미 벼룩 (Snare Flea) | 51 | 93 | 48 | 30 | 38 | 41 | 31 | 7 | 54 | 77 | 15 |
-| 유령 소녀 (Ghost Girl) | 1 | 1 |  |  |  | 1 | 20 | 3 | 17 | 35 |  |
-| 이발사 (Barber) |  | 3 | 14 |  |  | 14 | 11 | 11 |  | 43 | 36 |
-| 집사 (Butler) |  |  |  |  |  |  | 16 | 17 |  | 91 |  |
-| 코일헤드 (Coil-Head) |  |  | 6 | 27 | 10 | 17 | 43 | 5 | 59 | 86 | 25 |
-| 포자 도마뱀 (Spore Lizard) | 28 | 14 | 19 | 7 | 9 | 33 | 7 | 3 | 16 | 90 | 35 |
-| 하이그로디어 (Hygrodere) | 31 | 28 | 28 | 35 | 15 | 36 | 6 | 7 | 20 | 73 | 42 |
-| 호두까기 인형 (Nutcracker) | 1 | 1 |  | 2 | 3 | 2 | 100 | 6 | 71 | 100 | 22 |
+| 가면 쓴 사람 (Masked) |  |  |  |  |  | <span class="lc-heat" style="--p:0.16">3%</span> | <span class="lc-heat" style="--p:0.62">39%</span> |  | <span class="lc-heat" style="--p:0.74">55%</span> | <span class="lc-heat" style="--p:0.68">47%</span> |  |
+| 광대 (Jester) |  |  |  |  | <span class="lc-heat" style="--p:0.00">1% 미만</span> | <span class="lc-heat" style="--p:0.00">1% 미만</span> | <span class="lc-heat" style="--p:0.78">61%</span> | <span class="lc-heat" style="--p:0.52">27%</span> | <span class="lc-heat" style="--p:0.88">78%</span> | <span class="lc-heat" style="--p:0.65">42%</span> |  |
+| 늪지 점액괴어 (Backwater Gunkfish) | <span class="lc-heat" style="--p:0.18">3%</span> | <span class="lc-heat" style="--p:0.36">13%</span> | <span class="lc-heat" style="--p:0.51">26%</span> | <span class="lc-heat" style="--p:0.68">46%</span> | <span class="lc-heat" style="--p:0.93">86%</span> | <span class="lc-heat" style="--p:0.62">38%</span> | <span class="lc-heat" style="--p:0.36">13%</span> | <span class="lc-heat" style="--p:0.30">9%</span> | <span class="lc-heat" style="--p:0.87">76%</span> | <span class="lc-heat" style="--p:0.53">28%</span> |  |
+| 벙커 거미 (Bunker Spider) | <span class="lc-heat" style="--p:0.73">54%</span> | <span class="lc-heat" style="--p:0.78">60%</span> | <span class="lc-heat" style="--p:0.65">42%</span> | <span class="lc-heat" style="--p:0.89">80%</span> | <span class="lc-heat" style="--p:0.91">84%</span> | <span class="lc-heat" style="--p:0.90">82%</span> | <span class="lc-heat" style="--p:0.72">52%</span> | <span class="lc-heat" style="--p:0.49">24%</span> | <span class="lc-heat" style="--p:0.86">75%</span> | <span class="lc-heat" style="--p:0.70">48%</span> | <span class="lc-heat" style="--p:0.63">39%</span> |
+| 브래컨 (Bracken) | <span class="lc-heat" style="--p:0.25">6%</span> | <span class="lc-heat" style="--p:0.28">8%</span> | <span class="lc-heat" style="--p:0.76">58%</span> | <span class="lc-heat" style="--p:0.24">6%</span> | <span class="lc-heat" style="--p:0.82">67%</span> | <span class="lc-heat" style="--p:0.75">57%</span> | <span class="lc-heat" style="--p:0.70">49%</span> | <span class="lc-heat" style="--p:0.60">37%</span> | <span class="lc-heat" style="--p:0.81">66%</span> | <span class="lc-heat" style="--p:0.66">44%</span> | <span class="lc-heat" style="--p:0.17">3%</span> |
+| 비축 벌레 (Hoarding Bug) | <span class="lc-heat" style="--p:0.63">39%</span> | <span class="lc-heat" style="--p:0.86">73%</span> | <span class="lc-heat" style="--p:0.82">67%</span> | <span class="lc-heat" style="--p:0.69">48%</span> | <span class="lc-heat" style="--p:0.84">70%</span> | <span class="lc-heat" style="--p:0.86">75%</span> |  | <span class="lc-heat" style="--p:0.68">46%</span> | <span class="lc-heat" style="--p:0.79">63%</span> | <span class="lc-heat" style="--p:0.71">51%</span> | <span class="lc-heat" style="--p:0.95">91%</span> |
+| 시체 증식종 (Cadaver Growths) |  |  |  |  |  | <span class="lc-heat" style="--p:0.99">98%</span> | <span class="lc-heat" style="--p:0.28">8%</span> | <span class="lc-heat" style="--p:0.73">54%</span> |  | <span class="lc-heat" style="--p:0.41">17%</span> |  |
+| 맨이터 (Maneater) |  | <span class="lc-heat" style="--p:0.41">17%</span> | <span class="lc-heat" style="--p:0.72">52%</span> | <span class="lc-heat" style="--p:0.48">23%</span> | <span class="lc-heat" style="--p:0.49">24%</span> | <span class="lc-heat" style="--p:0.35">12%</span> |  | <span class="lc-heat" style="--p:0.36">13%</span> |  | <span class="lc-heat" style="--p:0.29">9%</span> |  |
+| 썸퍼 (Thumper) | <span class="lc-heat" style="--p:0.34">12%</span> | <span class="lc-heat" style="--p:0.47">22%</span> | <span class="lc-heat" style="--p:0.28">8%</span> | <span class="lc-heat" style="--p:0.96">93%</span> | <span class="lc-heat" style="--p:0.96">92%</span> | <span class="lc-heat" style="--p:0.72">51%</span> |  | <span class="lc-heat" style="--p:0.38">14%</span> | <span class="lc-heat" style="--p:0.86">74%</span> | <span class="lc-heat" style="--p:0.67">45%</span> | <span class="lc-heat" style="--p:0.68">46%</span> |
+| 올가미 벼룩 (Snare Flea) | <span class="lc-heat" style="--p:0.79">63%</span> | <span class="lc-heat" style="--p:0.89">80%</span> | <span class="lc-heat" style="--p:0.76">58%</span> | <span class="lc-heat" style="--p:0.84">70%</span> | <span class="lc-heat" style="--p:0.85">72%</span> | <span class="lc-heat" style="--p:0.86">74%</span> | <span class="lc-heat" style="--p:0.68">47%</span> | <span class="lc-heat" style="--p:0.68">46%</span> | <span class="lc-heat" style="--p:0.87">76%</span> | <span class="lc-heat" style="--p:0.66">43%</span> | <span class="lc-heat" style="--p:0.55">30%</span> |
+| 유령 소녀 (Ghost Girl) | <span class="lc-heat" style="--p:0.10">1%</span> | <span class="lc-heat" style="--p:0.09">1%</span> |  |  |  | <span class="lc-heat" style="--p:0.16">3%</span> | <span class="lc-heat" style="--p:0.54">29%</span> | <span class="lc-heat" style="--p:0.42">18%</span> | <span class="lc-heat" style="--p:0.57">32%</span> | <span class="lc-heat" style="--p:0.46">21%</span> |  |
+| 이발사 (Barber) |  | <span class="lc-heat" style="--p:0.11">1%</span> | <span class="lc-heat" style="--p:0.23">5%</span> |  |  | <span class="lc-heat" style="--p:0.08">1%</span> | <span class="lc-heat" style="--p:0.23">5%</span> | <span class="lc-heat" style="--p:0.44">20%</span> |  | <span class="lc-heat" style="--p:0.21">4%</span> | <span class="lc-heat" style="--p:0.52">27%</span> |
+| 집사 (Butler) |  |  |  |  |  |  | <span class="lc-heat" style="--p:0.48">24%</span> | <span class="lc-heat" style="--p:0.86">74%</span> |  | <span class="lc-heat" style="--p:0.67">45%</span> |  |
+| 코일헤드 (Coil-Head) |  |  | <span class="lc-heat" style="--p:0.32">10%</span> | <span class="lc-heat" style="--p:0.82">67%</span> | <span class="lc-heat" style="--p:0.53">29%</span> | <span class="lc-heat" style="--p:0.65">42%</span> | <span class="lc-heat" style="--p:0.77">59%</span> | <span class="lc-heat" style="--p:0.59">35%</span> | <span class="lc-heat" style="--p:0.89">79%</span> | <span class="lc-heat" style="--p:0.68">47%</span> | <span class="lc-heat" style="--p:0.68">46%</span> |
+| 포자 도마뱀 (Spore Lizard) | <span class="lc-heat" style="--p:0.62">39%</span> | <span class="lc-heat" style="--p:0.45">21%</span> | <span class="lc-heat" style="--p:0.54">29%</span> | <span class="lc-heat" style="--p:0.49">24%</span> | <span class="lc-heat" style="--p:0.51">26%</span> | <span class="lc-heat" style="--p:0.81">66%</span> | <span class="lc-heat" style="--p:0.35">13%</span> | <span class="lc-heat" style="--p:0.48">23%</span> | <span class="lc-heat" style="--p:0.58">34%</span> | <span class="lc-heat" style="--p:0.70">49%</span> | <span class="lc-heat" style="--p:0.77">59%</span> |
+| 하이그로디어 (Hygrodere) | <span class="lc-heat" style="--p:0.64">42%</span> | <span class="lc-heat" style="--p:0.60">36%</span> | <span class="lc-heat" style="--p:0.62">38%</span> | <span class="lc-heat" style="--p:0.87">76%</span> | <span class="lc-heat" style="--p:0.63">39%</span> | <span class="lc-heat" style="--p:0.82">68%</span> | <span class="lc-heat" style="--p:0.33">11%</span> | <span class="lc-heat" style="--p:0.67">45%</span> | <span class="lc-heat" style="--p:0.62">39%</span> | <span class="lc-heat" style="--p:0.63">40%</span> | <span class="lc-heat" style="--p:0.81">65%</span> |
+| 호두까기 인형 (Nutcracker) | <span class="lc-heat" style="--p:0.13">2%</span> | <span class="lc-heat" style="--p:0.12">1%</span> |  | <span class="lc-heat" style="--p:0.29">8%</span> | <span class="lc-heat" style="--p:0.32">10%</span> | <span class="lc-heat" style="--p:0.24">6%</span> | <span class="lc-heat" style="--p:0.94">88%</span> | <span class="lc-heat" style="--p:0.63">40%</span> | <span class="lc-heat" style="--p:0.92">85%</span> | <span class="lc-heat" style="--p:0.72">52%</span> | <span class="lc-heat" style="--p:0.65">42%</span> |
 
 ### 외부 {#등장-외부}
 
 | 몬스터 | 익스 | 어슈 | 보우 | 오펜 | 마치 | 애더 | 렌드 | 다인 | 타이 | 아터 | 엠브 |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 개코 매 (Baboon Hawk) |  | 20 | 22 | 60 | 35 | 52 |  |  |  | 7 |  |
-| 눈 없는 개 (Eyeless Dog) | 75 | 78 | 3 | 100 | 49 | 19 | 74 | 19 | 80 | 19 | 3 |
-| 숲지기 (Forest Keeper) | 1 | 1 | 100 | 9 | 64 | 14 | 60 | 100 | 32 | 23 | 3 |
-| 올드 버드 (Old Bird) | 3 |  | 1 | 5 |  | 3 |  | 3 | 7 | 45 | 100 |
-| 육지 레비아탄 (Earth Leviathan) | 56 | 95 | 7 | 37 | 10 | 6 |  | 10 | 4 | 6 | 9 |
-| 페이오파 (Feiopar) |  |  | 100 |  | 28 |  |  |  |  |  |  |
+| 개코 매 (Baboon Hawk) |  | <span class="lc-heat" style="--p:0.56">32%</span> | <span class="lc-heat" style="--p:0.75">56%</span> | <span class="lc-heat" style="--p:0.83">70%</span> | <span class="lc-heat" style="--p:0.82">67%</span> | <span class="lc-heat" style="--p:0.95">90%</span> |  |  |  | <span class="lc-heat" style="--p:0.79">63%</span> |  |
+| 눈 없는 개 (Eyeless Dog) | <span class="lc-heat" style="--p:0.79">62%</span> | <span class="lc-heat" style="--p:0.89">80%</span> | <span class="lc-heat" style="--p:0.18">3%</span> | <span class="lc-heat" style="--p:0.93">86%</span> | <span class="lc-heat" style="--p:0.86">74%</span> | <span class="lc-heat" style="--p:0.77">60%</span> | <span class="lc-heat" style="--p:0.85">73%</span> | <span class="lc-heat" style="--p:0.61">38%</span> | <span class="lc-heat" style="--p:0.94">89%</span> | <span class="lc-heat" style="--p:0.84">70%</span> | <span class="lc-heat" style="--p:0.65">43%</span> |
+| 숲지기 (Forest Keeper) | <span class="lc-heat" style="--p:0.10">1%</span> | <span class="lc-heat" style="--p:0.11">1%</span> | <span class="lc-heat" style="--p:0.83">70%</span> | <span class="lc-heat" style="--p:0.37">14%</span> | <span class="lc-heat" style="--p:0.91">84%</span> | <span class="lc-heat" style="--p:0.70">48%</span> | <span class="lc-heat" style="--p:0.79">63%</span> | <span class="lc-heat" style="--p:1.00">100%</span> | <span class="lc-heat" style="--p:0.75">57%</span> | <span class="lc-heat" style="--p:0.87">76%</span> | <span class="lc-heat" style="--p:0.64">42%</span> |
+| 올드 버드 (Old Bird) | <span class="lc-heat" style="--p:0.20">4%</span> |  | <span class="lc-heat" style="--p:0.04">1% 미만</span> | <span class="lc-heat" style="--p:0.26">7%</span> |  | <span class="lc-heat" style="--p:0.34">12%</span> |  | <span class="lc-heat" style="--p:0.25">6%</span> | <span class="lc-heat" style="--p:0.34">12%</span> | <span class="lc-heat" style="--p:0.96">92%</span> | <span class="lc-heat" style="--p:1.00">100%</span> |
+| 육지 레비아탄 (Earth Leviathan) | <span class="lc-heat" style="--p:0.72">52%</span> | <span class="lc-heat" style="--p:0.92">84%</span> | <span class="lc-heat" style="--p:0.26">7%</span> | <span class="lc-heat" style="--p:0.70">50%</span> | <span class="lc-heat" style="--p:0.47">22%</span> | <span class="lc-heat" style="--p:0.50">25%</span> |  | <span class="lc-heat" style="--p:0.47">22%</span> | <span class="lc-heat" style="--p:0.31">10%</span> | <span class="lc-heat" style="--p:0.57">33%</span> | <span class="lc-heat" style="--p:0.90">81%</span> |
+| 페이오파 (Feiopar) |  |  | <span class="lc-heat" style="--p:0.86">74%</span> |  | <span class="lc-heat" style="--p:0.72">51%</span> |  |  |  |  |  |  |
 
 ### 주간 {#등장-주간}
 
 | 몬스터 | 익스 | 어슈 | 보우 | 오펜 | 마치 | 애더 | 렌드 | 다인 | 타이 | 아터 | 엠브 |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 거대 딱따구리 (Giant Sapsucker) |  | 8 | 14 |  |  | 4 |  |  |  |  |  |
-| 만티코일 (Manticoil) | 74 | 100 | 100 | 100 | 83 | 63 |  |  |  | 90 |  |
-| 배회 메뚜기 (Roaming Locust) | 52 | 46 | 40 |  | 39 | 28 |  |  |  | 67 |  |
-| 튤립 뱀 (Tulip Snake) |  | 3 | 3 |  | 1 | 7 |  |  |  | 5 |  |
-| 회로 벌 (Circuit Bees) | 22 | 43 | 36 |  | 70 | 12 |  |  |  | 30 |  |
+| 거대 딱따구리 (Giant Sapsucker) |  | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.48">23%</span> |  |  | <span class="lc-heat" style="--p:0.38">15%</span> |  |  |  |  |  |
+| 만티코일 (Manticoil) | <span class="lc-heat" style="--p:0.90">81%</span> | <span class="lc-heat" style="--p:0.99">99%</span> | <span class="lc-heat" style="--p:0.98">95%</span> | <span class="lc-heat" style="--p:0.39">15%</span> | <span class="lc-heat" style="--p:0.98">97%</span> | <span class="lc-heat" style="--p:0.99">97%</span> |  |  |  | <span class="lc-heat" style="--p:0.91">82%</span> |  |
+| 배회 메뚜기 (Roaming Locust) | <span class="lc-heat" style="--p:0.85">73%</span> | <span class="lc-heat" style="--p:0.83">68%</span> | <span class="lc-heat" style="--p:0.96">92%</span> |  | <span class="lc-heat" style="--p:0.96">93%</span> | <span class="lc-heat" style="--p:1.00">99%</span> |  |  |  | <span class="lc-heat" style="--p:0.84">71%</span> |  |
+| 튤립 뱀 (Tulip Snake) |  | <span class="lc-heat" style="--p:0.19">4%</span> | <span class="lc-heat" style="--p:0.55">30%</span> |  | <span class="lc-heat" style="--p:0.00">1% 미만</span> | <span class="lc-heat" style="--p:0.88">78%</span> |  |  |  | <span class="lc-heat" style="--p:0.30">9%</span> |  |
+| 회로 벌 (Circuit Bees) | <span class="lc-heat" style="--p:0.47">22%</span> | <span class="lc-heat" style="--p:0.90">81%</span> | <span class="lc-heat" style="--p:0.66">43%</span> |  | <span class="lc-heat" style="--p:0.80">65%</span> | <span class="lc-heat" style="--p:0.63">40%</span> |  |  |  | <span class="lc-heat" style="--p:0.45">20%</span> |  |
 
 ### 은폐 수풀 {#등장-은폐-수풀}
 

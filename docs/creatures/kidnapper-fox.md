@@ -153,11 +153,17 @@
 
 ## 시간대
 
-그 시각의 희귀도에 곱하는 값입니다. (1 = 그대로, 0 = 안 나옴) 자세한 설명은 [생명체](index.md#시간대)에 있습니다.
+그 시각에 희귀도가 몇 %로 적용되는지입니다. (100% = 그대로, 0% = 안 나옴) 자세한 설명은 [생명체](index.md#시간대)에 있습니다.
 
-| 06시 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 |
-|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| 1.00 | 1.00 | 1.00 | 0.99 | 0.95 | 0.88 | 0.76 | 0.58 | 0.33 |
+늦을수록 낮아져 22시에는 **33%**입니다.
+
+<svg class="lc-curve" viewBox="0 0 560 210" role="img" aria-label="시간 곡선: 6시 100%, 8시 100%, 10시 100%, 12시 99%, 14시 95%, 16시 88%, 18시 76%, 20시 58%, 22시 33%"><line class="lc-curve__grid" x1="46" x2="544" y1="176.0" y2="176.0"/><text class="lc-curve__tick" x="40" y="180.0" text-anchor="end">0%</text><line class="lc-curve__grid" x1="46" x2="544" y1="95.0" y2="95.0"/><text class="lc-curve__tick" x="40" y="99.0" text-anchor="end">50%</text><line class="lc-curve__base" x1="46" x2="544" y1="14.0" y2="14.0"/><text class="lc-curve__tick" x="40" y="18.0" text-anchor="end">100%</text><text class="lc-curve__tick" x="46.0" y="198" text-anchor="middle">06시</text><text class="lc-curve__tick" x="108.2" y="198" text-anchor="middle">08시</text><text class="lc-curve__tick" x="170.5" y="198" text-anchor="middle">10시</text><text class="lc-curve__tick" x="232.8" y="198" text-anchor="middle">12시</text><text class="lc-curve__tick" x="295.0" y="198" text-anchor="middle">14시</text><text class="lc-curve__tick" x="357.2" y="198" text-anchor="middle">16시</text><text class="lc-curve__tick" x="419.5" y="198" text-anchor="middle">18시</text><text class="lc-curve__tick" x="481.8" y="198" text-anchor="middle">20시</text><text class="lc-curve__tick" x="544.0" y="198" text-anchor="middle">22시</text><polyline class="lc-curve__line" points="46.0,14.0 108.2,14.0 170.5,14.0 232.8,15.6 295.0,22.1 357.2,33.4 419.5,52.9 481.8,82.0 544.0,122.5"/><g class="lc-curve__pt"><title>06시: 100%</title><circle class="lc-curve__hit" cx="46.0" cy="14.0" r="11"/><circle class="lc-curve__dot" cx="46.0" cy="14.0" r="4"/></g><g class="lc-curve__pt"><title>08시: 100%</title><circle class="lc-curve__hit" cx="108.2" cy="14.0" r="11"/><circle class="lc-curve__dot" cx="108.2" cy="14.0" r="4"/></g><g class="lc-curve__pt"><title>10시: 100%</title><circle class="lc-curve__hit" cx="170.5" cy="14.0" r="11"/><circle class="lc-curve__dot" cx="170.5" cy="14.0" r="4"/></g><g class="lc-curve__pt"><title>12시: 99%</title><circle class="lc-curve__hit" cx="232.8" cy="15.6" r="11"/><circle class="lc-curve__dot" cx="232.8" cy="15.6" r="4"/></g><g class="lc-curve__pt"><title>14시: 95%</title><circle class="lc-curve__hit" cx="295.0" cy="22.1" r="11"/><circle class="lc-curve__dot" cx="295.0" cy="22.1" r="4"/></g><g class="lc-curve__pt"><title>16시: 88%</title><circle class="lc-curve__hit" cx="357.2" cy="33.4" r="11"/><circle class="lc-curve__dot" cx="357.2" cy="33.4" r="4"/></g><g class="lc-curve__pt"><title>18시: 76%</title><circle class="lc-curve__hit" cx="419.5" cy="52.9" r="11"/><circle class="lc-curve__dot" cx="419.5" cy="52.9" r="4"/></g><g class="lc-curve__pt"><title>20시: 58%</title><circle class="lc-curve__hit" cx="481.8" cy="82.0" r="11"/><circle class="lc-curve__dot" cx="481.8" cy="82.0" r="4"/></g><g class="lc-curve__pt"><title>22시: 33%</title><circle class="lc-curve__hit" cx="544.0" cy="122.5" r="11"/><circle class="lc-curve__dot" cx="544.0" cy="122.5" r="4"/></g></svg>
+
+??? note "시각별 값"
+
+    | 06시 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 |
+    |--:|--:|--:|--:|--:|--:|--:|--:|--:|
+    | 100% | 100% | 100% | 99% | 95% | 88% | 76% | 58% | 33% |
 
 ## 관련 문서
 

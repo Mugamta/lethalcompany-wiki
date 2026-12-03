@@ -119,23 +119,44 @@
 
 - 딱따구리 발소리는 눈 없는 개가 무시합니다.
 
-## 등장 위성
+## 등장 확률
 
-숫자는 **희귀도**(뽑기 가중치)입니다. 표에 없는 위성에는 나오지 않습니다.
+- **하루 동안**: 그날 한 마리 이상 나올 확률입니다. 주간 몬스터는 날씨·마감과 관계없습니다.
+- **한 번 뽑을 때**: 주간 몬스터를 한 마리 뽑을 때 이 몬스터가 나올 확률입니다. (희귀도 × [시간 곡선](#시간대)) 시각에 따라 달라지면 범위로 적었습니다.
+- 몬스터를 죽이지 않았다고 보고 계산했습니다. 계산 방법은 [시간대별 기대 스폰](../moons/forecast.md#계산-방법)에 있습니다.
+- 표에 없는 위성에는 나오지 않습니다.
 
-| 위성 | 희귀도 |
-|---|--:|
-| [보우](../moons/vow.md) | 14 |
-| [어슈어런스](../moons/assurance.md) | 8 |
-| [애더먼스](../moons/adamance.md) | 4 |
+| 위성 | 하루 동안 | 한 번 뽑을 때 | 희귀도 |
+|---|--:|--:|--:|
+| [보우](../moons/vow.md) | 23% | 0 ~ 8% | 14 |
+| [어슈어런스](../moons/assurance.md) | 15% | 0 ~ 4% | 8 |
+| [애더먼스](../moons/adamance.md) | 15% | 0 ~ 3% | 4 |
+
+### 시각별로 이미 나왔을 확률
+
+그 시각의 스폰 배치까지 한 마리 이상 나왔을 확률입니다. 색이 진할수록 높습니다. (주간 몬스터는 날씨·마감과 관계없습니다)
+
+| 위성 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 |
+|---|--:|--:|--:|--:|--:|--:|--:|--:|
+| [보우](../moons/vow.md) | <span class="lc-heat" style="--p:0.48">23%</span> | <span class="lc-heat" style="--p:0.48">23%</span> | <span class="lc-heat" style="--p:0.48">23%</span> | <span class="lc-heat" style="--p:0.48">23%</span> | <span class="lc-heat" style="--p:0.48">23%</span> | <span class="lc-heat" style="--p:0.48">23%</span> | <span class="lc-heat" style="--p:0.48">23%</span> | <span class="lc-heat" style="--p:0.48">23%</span> |
+| [어슈어런스](../moons/assurance.md) | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> |
+| [애더먼스](../moons/adamance.md) | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> | <span class="lc-heat" style="--p:0.38">15%</span> |
+
+시각은 스폰 배치의 곡선 시각이라 실제로 나오는 시각과 조금 다릅니다. ([그래프 읽는 법](../moons/forecast.md#그래프-읽는-법))
 
 ## 시간대
 
-그 시각의 희귀도에 곱하는 값입니다. (1 = 그대로, 0 = 안 나옴) 자세한 설명은 [생명체](index.md#시간대)에 있습니다.
+그 시각에 희귀도가 몇 %로 적용되는지입니다. (100% = 그대로, 0% = 안 나옴) 자세한 설명은 [생명체](index.md#시간대)에 있습니다.
 
-| 06시 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 | 떠남 |
-|--:|--:|--:|--:|--:|--:|--:|--:|--:|---|
-| 1.00 | 0.96 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 23:57 |
+10시부터는 **0%**라 새로 뽑히지 않습니다.
+
+<svg class="lc-curve" viewBox="0 0 560 210" role="img" aria-label="시간 곡선: 6시 100%, 8시 96%, 10시 0%, 12시 0%, 14시 0%, 16시 0%, 18시 0%, 20시 0%, 22시 0%"><line class="lc-curve__grid" x1="46" x2="544" y1="176.0" y2="176.0"/><text class="lc-curve__tick" x="40" y="180.0" text-anchor="end">0%</text><line class="lc-curve__grid" x1="46" x2="544" y1="95.0" y2="95.0"/><text class="lc-curve__tick" x="40" y="99.0" text-anchor="end">50%</text><line class="lc-curve__base" x1="46" x2="544" y1="14.0" y2="14.0"/><text class="lc-curve__tick" x="40" y="18.0" text-anchor="end">100%</text><text class="lc-curve__tick" x="46.0" y="198" text-anchor="middle">06시</text><text class="lc-curve__tick" x="108.2" y="198" text-anchor="middle">08시</text><text class="lc-curve__tick" x="170.5" y="198" text-anchor="middle">10시</text><text class="lc-curve__tick" x="232.8" y="198" text-anchor="middle">12시</text><text class="lc-curve__tick" x="295.0" y="198" text-anchor="middle">14시</text><text class="lc-curve__tick" x="357.2" y="198" text-anchor="middle">16시</text><text class="lc-curve__tick" x="419.5" y="198" text-anchor="middle">18시</text><text class="lc-curve__tick" x="481.8" y="198" text-anchor="middle">20시</text><text class="lc-curve__tick" x="544.0" y="198" text-anchor="middle">22시</text><polyline class="lc-curve__line" points="46.0,14.0 108.2,20.5 170.5,176.0 232.8,176.0 295.0,176.0 357.2,176.0 419.5,176.0 481.8,176.0 544.0,176.0"/><g class="lc-curve__pt"><title>06시: 100%</title><circle class="lc-curve__hit" cx="46.0" cy="14.0" r="11"/><circle class="lc-curve__dot" cx="46.0" cy="14.0" r="4"/></g><g class="lc-curve__pt"><title>08시: 96%</title><circle class="lc-curve__hit" cx="108.2" cy="20.5" r="11"/><circle class="lc-curve__dot" cx="108.2" cy="20.5" r="4"/></g><g class="lc-curve__pt"><title>10시: 0%</title><circle class="lc-curve__hit" cx="170.5" cy="176.0" r="11"/><circle class="lc-curve__dot" cx="170.5" cy="176.0" r="4"/></g><g class="lc-curve__pt"><title>12시: 0%</title><circle class="lc-curve__hit" cx="232.8" cy="176.0" r="11"/><circle class="lc-curve__dot" cx="232.8" cy="176.0" r="4"/></g><g class="lc-curve__pt"><title>14시: 0%</title><circle class="lc-curve__hit" cx="295.0" cy="176.0" r="11"/><circle class="lc-curve__dot" cx="295.0" cy="176.0" r="4"/></g><g class="lc-curve__pt"><title>16시: 0%</title><circle class="lc-curve__hit" cx="357.2" cy="176.0" r="11"/><circle class="lc-curve__dot" cx="357.2" cy="176.0" r="4"/></g><g class="lc-curve__pt"><title>18시: 0%</title><circle class="lc-curve__hit" cx="419.5" cy="176.0" r="11"/><circle class="lc-curve__dot" cx="419.5" cy="176.0" r="4"/></g><g class="lc-curve__pt"><title>20시: 0%</title><circle class="lc-curve__hit" cx="481.8" cy="176.0" r="11"/><circle class="lc-curve__dot" cx="481.8" cy="176.0" r="4"/></g><g class="lc-curve__pt"><title>22시: 0%</title><circle class="lc-curve__hit" cx="544.0" cy="176.0" r="11"/><circle class="lc-curve__dot" cx="544.0" cy="176.0" r="4"/></g></svg>
+
+??? note "시각별 값"
+
+    | 06시 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 | 떠남 |
+    |--:|--:|--:|--:|--:|--:|--:|--:|--:|---|
+    | 100% | 96% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 23:57 |
 
 주간 몬스터는 "떠남" 시각이 지나면 떠나고, 그 뒤로는 스폰되지도 않습니다.
 
