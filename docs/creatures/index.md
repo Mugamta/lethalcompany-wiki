@@ -76,7 +76,7 @@
 
 | 몬스터 | 체력 | 공격력 | 간격 | 이동속도 | 파워 | 최대 |
 |---|---|---|---|---|--:|--:|
-| **[거대 딱따구리](giant-sapsucker.md)** (Giant Sapsucker) | 28 | 10 | 쪼기마다 | 순찰 8 · 공격 12~18 | 4 | 1 |
+| **[거대 딱따구리](giant-sapsucker.md)** (Giant Sapsucker) | 28 | 10 | 0.12~0.37초 (쪼기마다) | 순찰 8 · 공격 12~18 | 4 | 1 |
 | **[만티코일](manticoil.md)** (Manticoil) | 2 | 없음 | — | 5~19 | 1 | 16 |
 | **[배회 메뚜기](roaming-locust.md)** (Roaming Locust) | 불가 | 없음 | — | — | 1 | 5 |
 | **[튤립 뱀](tulip-snake.md)** (Tulip Snake) | 3 | 없음 (들어 올림) | — | 4.5~7 | 0.5 | 12 |
