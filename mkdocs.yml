@@ -99,7 +99,9 @@ nav:
           - 5-엠브리온: moons/embrion.md
           - 71-고르디온(회사): moons/company.md
   - 기상: weather/index.md
-  - 폐기물: scrap/index.md
+  - 폐기물:
+      - scrap/index.md
+      - 선물 상자: scrap/gift-box.md
   - 아이템:
       - items/index.md
       - 상점 아이템:
