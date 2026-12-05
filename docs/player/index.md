@@ -103,6 +103,7 @@
 | `StairHoleTile` | 약 33m | 16.6 × 18m |
 
 - 광산 타일(`MineshaftStartTile`, `DeepShaftTile`, `CaveLongRampTile`, `CaveForkStairTile`)에도 같은 판정이 있습니다.
+- 몬스터는 이 판정에 죽지 않고, 애초에 구덩이에 떨어지지 않습니다. ([몬스터 이동 경로·지형](../creatures/navigation.md))
 
 ## 스태미나
 
