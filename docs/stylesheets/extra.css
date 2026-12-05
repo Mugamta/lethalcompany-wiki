@@ -223,3 +223,21 @@
 .lc-curve .lc-curve__dot { fill: var(--lc-s1); stroke: var(--md-default-bg-color); stroke-width: 2; }
 .lc-curve .lc-curve__hit { fill: transparent; }
 .lc-curve .lc-curve__pt:hover .lc-curve__dot { r: 6; }
+
+/* ── 산탄총 판정 범위 그림 (items/shotgun.md) ── */
+.md-typeset .lc-range {
+  display: block;
+  width: 100%;
+  max-width: 560px;
+  height: auto;
+  margin: 0.6em 0 1em;
+}
+.lc-range .lc-range__z { fill: var(--lc-s1); stroke: var(--md-default-bg-color); stroke-width: 1.5; }
+.lc-range .lc-range__z1 { fill-opacity: 0.6; }
+.lc-range .lc-range__z2 { fill-opacity: 0.35; }
+.lc-range .lc-range__z3 { fill-opacity: 0.16; }
+.lc-range .lc-range__val { fill: var(--md-default-fg-color); font-size: 16px; font-weight: 700; }
+.lc-range .lc-range__tick { fill: var(--md-default-fg-color--light); font-size: 13px; }
+.lc-range .lc-range__axis { fill: none; stroke: var(--md-default-fg-color--lighter); stroke-width: 1; stroke-dasharray: 4 3; }
+.lc-range .lc-range__skip { fill: none; stroke: var(--md-default-fg-color--light); stroke-width: 1.5; stroke-dasharray: 5 4; }
+.lc-range .lc-range__gun { fill: var(--md-default-fg-color); }
