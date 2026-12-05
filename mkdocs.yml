@@ -128,6 +128,7 @@ nav:
       - 감지·추격: creatures/detection.md
       - 소리와 눈 없는 개: creatures/noise.md
       - 체력·공격·상태: creatures/combat.md
+      - 이동 경로·지형: creatures/navigation.md
       - 시체 증식: creatures/cadaver.md
       - 몬스터별:
           - 실내:
