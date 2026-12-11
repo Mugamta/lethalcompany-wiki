@@ -1,6 +1,6 @@
 # 상점 아이템
 
-터미널 `store`에서 사서 [배송선](../ship/economy.md#배송-터미널-주문)으로 받는 도구입니다.
+터미널 (Terminal) `store`에서 사서 [배송선](../ship/economy.md#배송-터미널-주문)으로 받는 도구입니다.
 값은 게임 에셋(`Item`)과 프리팹에서 직접 읽었습니다.
 함선 강화·장식·슈트 가격은 [함선 강화·장식](../ship/index.md#함선-강화장식)에 있습니다.
 차량은 [크루저](cruiser.md)(370)에 있습니다.
@@ -10,7 +10,7 @@
 
 이름을 누르면 그 아이템만 다룬 문서로 갑니다.
 
-| 아이템 | 가격 | 무게(lb) | 배터리 | 전도성 | 최대 할인 |
+| 아이템 | 가격 | 무게(lb) | 배터리 | 전도성 (Conductive) | 최대 할인 |
 |---|--:|--:|---|:-:|--:|
 | [무전기](walkie-talkie.md) | 10 | 0 | 820초 (켠 동안) | | 80% |
 | [손전등](flashlight.md) | 15 | 0 | 140초 | | 80% |
@@ -37,14 +37,14 @@
 
 무게(lb)
 :   Round((`weight` − 1) × 105).
-    이동속도·스태미나에 주는 영향은 [플레이어](../player/index.md#이동속도와-무게)에 있습니다.
+    이동속도·스태미나 (Stamina)에 주는 영향은 [플레이어](../player/index.md#이동속도와-무게)에 있습니다.
 
 배터리
 :   가득 찬 상태에서 켜 두고 쓸 수 있는 시간(`batteryUsage`)입니다.
     함선 [충전기](../ship/index.md#배터리-충전기)에 대면 0.75초 만에 100%가 됩니다.
 
 전도성
-:   `isConductiveMetal`. 뇌우 때 [금속 벼락](../environment/index.md#금속-벼락)의 대상입니다.
+:   `isConductiveMetal`. 뇌우 (Stormy) 때 [금속 벼락](../environment/index.md#금속-벼락)의 대상입니다.
 
 최대 할인
 :   `highestSalePercentage`. 할인이 붙을 때 이 값까지 붙을 수 있습니다. 규칙은 아래 [할인](#할인)에 있습니다.
@@ -97,4 +97,4 @@
 
 - [폐기물](../scrap/index.md)
 - [함선](../ship/index.md) (터미널, 충전기)
-- [돈·할당량·배송](../ship/economy.md)
+- [돈·할당량 (Quota)·배송](../ship/economy.md)

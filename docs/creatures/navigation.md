@@ -33,11 +33,11 @@
 
 | 지형 (타일) | 링크 |
 |---|---|
-| 공장 끊어진 캣워크 (`CatwalkTile2x1Split`) | 가운데 들보(`BeamCollider`)가 **몬스터 전용 영역**(`EnemiesOnly`)입니다. 캣워크와 들보 사이를 링크 10개(수평 1.5~4.4m)가 잇습니다. 몬스터는 들보를 타고 건넙니다. |
+| 공장 (Facility) 끊어진 캣워크 (`CatwalkTile2x1Split`) | 가운데 들보(`BeamCollider`)가 **몬스터 전용 영역**(`EnemiesOnly`)입니다. 캣워크와 들보 사이를 링크 10개(수평 1.5~4.4m)가 잇습니다. 몬스터는 들보를 타고 건넙니다. |
 | 공장 큰 갈림길 (`LargeForkTileB`) | 점프 링크 18개, 최대 수평 6.5m. 일부는 한쪽 방향만 됩니다. |
 | 동굴 긴 경사로 구덩이 (`CaveLongRampTile`) | `JumpOverPit` 링크. 수평 6.7m, 높이차 3.9m |
 | 동굴 터널 (`TunnelSplit` 계열) | 수레·바위·상자 링크 각 20개 |
-| 저택 시작 방 (`ManorStartRoomSmall`) | 난간에서 뛰어내리는 링크 4개(8.5m 아래, 한쪽 방향) 등 30여 개 |
+| 저택 (Mansion) 시작 방 (`ManorStartRoomSmall`) | 난간에서 뛰어내리는 링크 4개(8.5m 아래, 한쪽 방향) 등 30여 개 |
 | 서재 (`LibraryTile`) | 최대 높이차 7.2m 링크 |
 
 - 몬스터 프리팹은 모두 링크를 **자동으로 건넙니다**(`autoTraverseOffMeshLink`). 점프 동작 없이 시작점에서 끝점까지 직선으로 미끄러지듯 이동합니다. [함선 지붕](../ship/index.md)에 올라가는 것과 같은 방식입니다.
@@ -53,7 +53,7 @@
 |---|---|
 | `SmallSpace` | 서버실(`4x4ServerRoomTile`) 서버 랙 밑 기어가는 공간(`CrawlSpaceModifier`), 랙 밑을 잇는 `UnderServerRack` 링크. `Diagonal1Tile` 가운데 배관 밑 |
 | `EnemiesOnly` | 끊어진 캣워크의 들보. **모든 몬스터가 항상 쓸 수 있습니다**(코드가 마스크에 강제로 넣음). |
-| `Not Walkable` | 선반 주변, 동굴 갈림길 막힌 쪽, 광산 엘리베이터 바닥 등. 길이 일부러 잘려 있습니다. |
+| `Not Walkable` | 선반 주변, 동굴 갈림길 막힌 쪽, 광산 (Mineshaft) 엘리베이터 바닥 등. 길이 일부러 잘려 있습니다. |
 | `Jump`, `Climb` | 링크에 붙는 영역. 실내는 대부분 `Jump`이고 `Climb`은 거의 없습니다(주로 함선 사다리·지붕). |
 
 ### 몬스터별 통과 여부
