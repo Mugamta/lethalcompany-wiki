@@ -1,6 +1,6 @@
 # 사망과 시체
 
-플레이어가 죽을 때 정해지는 **사망 원인**과 **시체 모양**, 시체를 보고 원인을 알아내는 방법입니다.
+플레이어가 죽을 때 정해지는 **사망 원인**과 **시체 (Body) 모양**, 시체를 보고 원인을 알아내는 방법입니다.
 코드(`PlayerControllerB.KillPlayer`, `SpawnDeadBody`, `DeadBodyInfo`)와 게임 에셋을 직접 확인했습니다.
 
 ## 시체로 원인 알아내기
@@ -14,7 +14,7 @@ Body of [이름]
 Cause of death: Mauling
 ```
 
-- 스캔 거리는 **2~10m**이고 시야가 필요합니다(시체 프리팹의 `ScanNodeProperties`).
+- 스캔 (Scan) 거리는 **2~10m**이고 시야가 필요합니다(시체 프리팹의 `ScanNodeProperties`).
 - 원인은 영어 이름 그대로 나옵니다. 뜻은 [아래 표](#사망-원인-목록)에 있습니다.
 - 몬스터 이름은 나오지 않습니다. 같은 `Mauling`이라도 광대·눈 없는 개·썸퍼 등 여럿일 수 있습니다. 이럴 때는 [시체 모양](#시체-모양)과 [핏자국](#피와-소리)으로 좁힙니다.
 
@@ -37,20 +37,20 @@ Cause of death: Mauling
 |---|---|---|
 | `Unknown` | 알 수 없음 | [유령 소녀](../creatures/ghost-girl.md), [하이그로디어](../creatures/hygrodere.md), [개코 매](../creatures/baboon-hawk.md), [육지 레비아탄](../creatures/earth-leviathan.md), 맵 밖으로 떨어짐, [회사 창구 괴물](../moons/company.md) |
 | `Bludgeoning` | 둔기 | 다른 플레이어에게 맞음(삽·정지 표지판 등) |
-| `Gravity` | 추락 | [낙하 피해](index.md#낙하-피해), [시설 구덩이](index.md#시설-구덩이-낙사-판정), [제트팩](../items/jetpack.md) 충돌, 불타 쓰러지는 [숲지기](../creatures/forest-keeper.md)에 깔림 |
+| `Gravity` | 추락 | [낙하 피해 (Fall damage)](index.md#낙하-피해), [시설 구덩이](index.md#시설-구덩이-낙사-판정), [제트팩](../items/jetpack.md) 충돌, 불타 쓰러지는 [숲지기](../creatures/forest-keeper.md)에 깔림 |
 | `Blast` | 폭발 | [지뢰](../traps/index.md), [벼락](../environment/index.md#벼락), [올드 버드](../creatures/old-bird.md) 미사일, [섬광탄](../items/stun-grenade.md), [크루저](../items/cruiser.md) 폭발 |
 | `Strangulation` | 목 졸림 | [브래컨](../creatures/bracken.md), [코일헤드](../creatures/coil-head.md), [가면 쓴 사람](../creatures/masked.md) |
 | `Suffocation` | 질식 | [올가미 벼룩](../creatures/snare-flea.md), [늪](../environment/index.md#늪), [저주받은 가면](../creatures/masked.md)을 씀, [제초제](../items/weed-killer.md) 치료 피해(감염자에게 뿌림), [시체 증식](../creatures/cadaver.md#발아)으로 터짐 |
 | `Mauling` | 물어뜯김 | [광대](../creatures/jester.md), [눈 없는 개](../creatures/eyeless-dog.md), [썸퍼](../creatures/thumper.md), [벙커 거미](../creatures/bunker-spider.md), [비축 벌레](../creatures/hoarding-bug.md), [맨이터](../creatures/maneater.md), [포자 도마뱀](../creatures/spore-lizard.md), [납치범 여우](../creatures/kidnapper-fox.md), [시체꽃](../creatures/cadaver-bloom.md) |
 | `Gunshots` | 총상 | [터렛](../traps/index.md), [산탄총](../items/shotgun.md)(호두까기 인형이 쏜 것 포함) |
-| `Crushing` | 깔림 | [천장 가시](../traps/index.md), [숲지기](../creatures/forest-keeper.md)에게 먹힘, [올드 버드](../creatures/old-bird.md)에게 밟힘, [크루저](../items/cruiser.md)에 치임, 운석, 아터피스 차고 문 |
+| `Crushing` | 깔림 | [천장 가시](../traps/index.md), [숲지기](../creatures/forest-keeper.md)에게 먹힘, [올드 버드](../creatures/old-bird.md)에게 밟힘, [크루저](../items/cruiser.md)에 치임, 운석 (Meteor), 아터피스 차고 문 |
 | `Drowning` | 익사 | [물](../environment/index.md#물)에서 숨이 다함, 회사 위성의 바다에 빠짐 |
 | `Abandoned` | 버려짐 | 이륙할 때 함선 밖에 남음 |
 | `Electrocution` | 감전 | [회로 벌](../creatures/circuit-bees.md), 전기의자(함선 가구) |
 | `Kicking` | 걷어차임 | [호두까기 인형](../creatures/nutcracker.md) 발차기 |
 | `Burning` | 불탐 | [올드 버드](../creatures/old-bird.md)에게 잡힘(화염 방사) |
 | `Stabbing` | 찔림 | [집사](../creatures/butler.md), [위장 말벌](../creatures/mask-hornets.md), [거대 딱따구리](../creatures/giant-sapsucker.md) |
-| `Fan` | 팬 | 공장 정문 방의 [팬](../environment/interiors.md) |
+| `Fan` | 팬 | 공장 (Facility) 정문 (Main entrance) 방의 [팬](../environment/interiors.md) |
 | `Inertia` | 관성 | [크루저](../items/cruiser.md)를 탄 채 세게 부딪힘 |
 | `Snipping` | 잘림 | [이발사](../creatures/barber.md) |
 | `Scratching` | 할퀴어짐 | [페이오파](../creatures/feiopar.md) |
@@ -67,9 +67,9 @@ Cause of death: Mauling
 | 0 | 보통 | 멀쩡한 몸 | 아래에 없는 모든 죽음 |
 | 1 | 머리 터짐 | 머리가 날아감 | [유령 소녀](../creatures/ghost-girl.md), 공장 [팬](../environment/interiors.md) |
 | 2 | 스프링 | 머리 대신 용수철 | [코일헤드](../creatures/coil-head.md) |
-| 3 | 감전 | 감전된 몸 | [회로 벌](../creatures/circuit-bees.md), 전기의자 |
-| 4 | 희극 가면 | 웃는 가면을 쓴 몸 | 희극 [가면](../creatures/masked.md)을 씀 |
-| 5 | 비극 가면 | 우는 가면을 쓴 몸 | 비극 [가면](../creatures/masked.md)을 씀 |
+| 3 | 감전 | 감전된 몸 | [회로 벌](../creatures/circuit-bees.md), 전기의자 (Electric chair) |
+| 4 | 희극 가면 (Comedy) | 웃는 가면을 쓴 몸 | 희극 [가면](../creatures/masked.md)을 씀 |
+| 5 | 비극 가면 (Tragedy) | 우는 가면을 쓴 몸 | 비극 [가면](../creatures/masked.md)을 씀 |
 | 6 | 탄 시체 | 까맣게 탐 | [올드 버드](../creatures/old-bird.md)에게 잡힘, [크루저](../items/cruiser.md) 폭발, 운석 |
 | 7 | 두 동강 | 몸이 반으로 잘림 | [이발사](../creatures/barber.md) |
 | 8 | 머리 없음 | 머리가 없음 | [납치범 여우](../creatures/kidnapper-fox.md), [시체꽃](../creatures/cadaver-bloom.md)에게 맞음 |
@@ -101,7 +101,7 @@ Cause of death: Mauling
 | `Crushing` | 탄 시체 | 운석 |
 | `Crushing` | 보통 | 천장 가시, 올드 버드 밟기, 크루저에 치임, 아터피스 차고 문 |
 | `Blast` | 탄 시체 | 크루저 폭발 |
-| `Blast` | 보통 | 지뢰, 벼락, 올드 버드 미사일, 섬광탄 |
+| `Blast` | 보통 | 지뢰 (Landmine), 벼락 (Lightning), 올드 버드 미사일, 섬광탄 |
 | `Burning` | 탄 시체 | 올드 버드에게 잡힘 |
 | `Suffocation` | 꽃 | 시체꽃 (시체 증식으로 터진 사람) |
 | `Suffocation` | 보통 | 올가미 벼룩, 제초제 치료 피해 |

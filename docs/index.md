@@ -8,21 +8,21 @@
 <div class="grid cards" markdown>
 
 - :material-rocket-launch: **[함선](ship/index.md)**
-  모니터, 단말기, 배터리 충전기, 문 유압장치, 순간이동기, 회사 매입률·할당량·해고, 배송
+  모니터, 단말기 (Terminal), 배터리 충전기, 문 유압장치, 순간이동기 (Teleporter), 회사 매입률 (Buying rate)·할당량 (Quota)·해고 (Fired), 배송
 - :material-earth: **[위성](moons/index.md)**
-  위성별 몬스터 희귀도·파워·시간대별 스폰 확률, 폐기물 목록, 스폰 규칙
+  위성별 몬스터 희귀도·파워 (Power level)·시간대별 스폰 확률, 폐기물 (Scrap) 목록, 스폰 규칙
 - :material-weather-lightning-rainy: **[기상](weather/index.md)**
-  비, 뇌우, 안개, 홍수, 일식의 효과와 날씨가 정해지는 방식
+  비 (Rainy), 뇌우 (Stormy), 안개 (Foggy), 홍수 (Flooded), 일식 (Eclipsed)의 효과와 날씨가 정해지는 방식
 - :material-treasure-chest: **[폐기물](scrap/index.md)**
-  가격 범위, 무게, 양손, 전도성, 배터리, 상호작용
+  가격 범위, 무게 (Weight), 양손, 전도성 (Conductive), 배터리, 상호작용
 - :material-skull: **[생명체](creatures/index.md)**
-  체력·처치 여부, 공격력·간격, 이동속도, 행동, 파워, 등장 위성과 시간대
+  체력 (Health)·처치 여부, 공격력·간격, 이동속도, 행동, 파워, 등장 위성과 시간대
 - :material-alert: **[함정](traps/index.md)**
-  증기 누출, 지뢰, 터렛, 천장 덫, 위성별 함정 개수
+  증기 누출, 지뢰 (Landmine), 터렛 (Turret), 천장 덫 (Spike trap), 위성별 함정 개수
 - :material-waves: **[환경 요소](environment/index.md)**
-  늪, 물(익사), 벼락, 은폐 수풀, 무너지는 다리
+  늪 (Quicksand), 물(익사), 벼락 (Lightning), 은폐 수풀, 무너지는 다리
 - :material-account-hard-hat: **[플레이어](player/index.md)**
-  체력, 낙하 피해, 맵 밖 추락, 스태미나, 이동속도, 정신 불안, 스캔, 채팅, 하루 끝 칭호, 포자 감염
+  체력, 낙하 피해 (Fall damage), 맵 밖 추락, 스태미나 (Stamina), 이동속도, 정신 불안 (Insanity), 스캔 (Scan), 채팅, 하루 끝 칭호, 포자 감염
 
 </div>
 
@@ -37,7 +37,7 @@
 
 - **확인 시점**: 2026년 11월 최신 버전(Unity 2022.3.62f2). 업데이트로 바뀔 수 있습니다.
 - **바닐라 기준**: 모드 몬스터·아이템은 다루지 않습니다.
-- **이름**: 한국어 패치 이름을 따르고, 영어 이름은 표에 괄호로 붙입니다.
+- **이름**: 한국어 패치 이름을 따르고, 영어 이름을 괄호로 붙입니다. 자기 문서가 있는 것(몬스터·아이템·위성 등)은 그 문서 제목에만, 나머지 용어는 문서마다 처음 나올 때 붙입니다.
 
 ## 자주 쓰는 용어
 
@@ -56,7 +56,7 @@
     0.63(약 17:20)부터 해 질 녘입니다.
 
 `currentDayTime`
-:   하루 시작부터 흐른 게임 초(하루 1080초). 벤트 스폰 시각이 이 단위입니다.
+:   하루 시작부터 흐른 게임 초(하루 1080초). 벤트 (Vent) 스폰 시각이 이 단위입니다.
 
 파워 (`PowerLevel`)
 :   몬스터마다 정해진 무게. 위성마다 실내·외부·주간 최대 파워가 있고, 그 안에서만 스폰됩니다.

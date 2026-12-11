@@ -6,10 +6,10 @@
 |---|---|
 | [감지·추격](detection.md) | 시야각·거리, 추격 시작·종료 조건 |
 | [소리와 눈 없는 개](noise.md) | 소리 범위·크기, 개가 바로 분노하는 거리 |
-| [체력·공격·상태](combat.md) | 무기 피해, 처치 불가 판정, 기절, 상태 번호 |
+| [체력 (Health)·공격·상태](combat.md) | 무기 피해, 처치 불가 판정, 기절 (Stun), 상태 번호 |
 | [시체 증식](cadaver.md) | 감염 진행, 치료, 퍼짐 |
 | [몬스터별 문서](#능력치) | 아래 표에서 이름을 누르면 그 몬스터만 모은 문서로 갑니다 |
-| [몬스터 스폰](../moons/spawning.md) | 파워, 시간당 마릿수, 벤트 |
+| [몬스터 스폰](../moons/spawning.md) | 파워 (Power level), 시간당 마릿수, 벤트 (Vent) |
 
 ## 표 읽는 법
 
@@ -47,7 +47,7 @@
 | **[광대](jester.md)** (Jester) | 불가 | 즉사 | — | 5 · 튀어나온 뒤 0→18 | 3 | 1 |
 | **[늪지 점액괴어](gunkfish.md)** (Backwater Gunkfish) | 4* | — | — | 0 → 5.5 · 위장 해제 돌진 | 0.5 | 6 |
 | **[벙커 거미](bunker-spider.md)** (Bunker Spider) | 5 | 90 | 1초 | 4.25~5.04 | 2 | 1 |
-| **[브래컨](bracken.md)** (Bracken) | 5 | 즉사 | — | 몰래 6 · 시체 운반 4~9 · 분노 3→12 | 3 | 1 |
+| **[브래컨](bracken.md)** (Bracken) | 5 | 즉사 | — | 몰래 6 · 시체 (Body) 운반 4~9 · 분노 3→12 | 3 | 1 |
 | **[비축 벌레](hoarding-bug.md)** (Hoarding Bug) | 3 | 30 (화났을 때) | 0.5초 | 6 · 분노 18 | 1 | 10 |
 | **[시체 증식종](cadaver-growths.md)** (Cadaver Growths) | 불가 | 감염 | — | 0 (고정) | 2 | 1 |
 | **[맨이터](maneater.md)** (Maneater) | 5 | 즉사 | — | 아기 2.5~6.25 · 성체 6 | 2 | 1 |
@@ -108,17 +108,17 @@
 
 - **[가면 쓴 사람](masked.md)** (Masked): 플레이어 흉내. 시야 45°/60m. 붙잡히면 즉사
 - **[광대](jester.md)** (Jester): 따라다니다 태엽을 감고 튀어나와 시설 안 아무나 추격
-- **[늪지 점액괴어](gunkfish.md)** (Backwater Gunkfish): 늪·물속에 위장. 1.5m 안 접근이나 맞으면 돌진
+- **[늪지 점액괴어](gunkfish.md)** (Backwater Gunkfish): 늪 (Quicksand)·물속에 위장. 1.5m 안 접근이나 맞으면 돌진
 - **[벙커 거미](bunker-spider.md)** (Bunker Spider): 거미줄을 치고 기다림. 시야 80°/15m
 - **[브래컨](bracken.md)** (Bracken): 가장 가까운 사람에게 몰래 접근. 들키면 피하고, 몰리거나 마주 노려보면 분노
-- **[비축 벌레](hoarding-bug.md)** (Hoarding Bug): 폐품을 둥지에 모음. 둥지 물건을 들거나 가까이 있으면 분노
+- **[비축 벌레](hoarding-bug.md)** (Hoarding Bug): 폐품 (Scrap)을 둥지에 모음. 둥지 물건을 들거나 가까이 있으면 분노
 - **[시체 증식종](cadaver-growths.md)** (Cadaver Growths): 방을 따라 퍼지며 식물이 있는 방 안의 플레이어를 감염
 - **[맨이터](maneater.md)** (Maneater): 아기는 울며 관찰, 자라면 성체가 되어 추격
 - **[썸퍼](thumper.md)** (Thumper): 시야 55°/60m에 보이면 추격, 직선에서 빨라짐
 - **[올가미 벼룩](snare-flea.md)** (Snare Flea): 천장에 붙어 있다가 바로 밑을 지나가면 떨어져 머리에 달라붙음
 - **[유령 소녀](ghost-girl.md)** (Ghost Girl): 한 명만 홀림. 그 사람에게만 보임. 여러 번 보면 추격
 - **[이발사](barber.md)** (Barber): 음악 박자에 맞춰 가장 가까운 사람 쪽으로 점프 이동
-- **[집사](butler.md)** (Butler): 평소엔 공격 안 함. 혼자 남은 사람을 노림. 맞으면 광폭. 죽으면 위장 말벌·부엌칼
+- **[집사](butler.md)** (Butler): 평소엔 공격 안 함. 혼자 남은 사람을 노림. 맞으면 광폭. 죽으면 위장 말벌·부엌칼 (Kitchen knife)
 - **[코일헤드](coil-head.md)** (Coil-Head): 보고 있으면 멈춤. 안 보면 빠르게 다가옴
 - **[포자 도마뱀](spore-lizard.md)** (Spore Lizard): 보이면 도망. 몰리거나 맞으면 반격
 - **[하이그로디어](hygrodere.md)** (Hygrodere): 시야 감지 없음. 가장 가까운 사람 쪽으로 천천히 이동. 붐박스를 들으면 얌전해짐
@@ -139,7 +139,7 @@
 - **[만티코일](manticoil.md)** (Manticoil): 들판을 날아다님. 공격 안 함
 - **[배회 메뚜기](roaming-locust.md)** (Roaming Locust): 떼 지어 떠다님. 다가가면 흩어짐
 - **[튤립 뱀](tulip-snake.md)** (Tulip Snake): 머리에 달라붙어 플레이어를 들어 올림
-- **[회로 벌](circuit-bees.md)** (Circuit Bees): 벌집 주변을 지킴. 벌집을 들면 그 사람을 끝까지 추격
+- **[회로 벌](circuit-bees.md)** (Circuit Bees): 벌집 (Hive) 주변을 지킴. 벌집을 들면 그 사람을 끝까지 추격
 
 ### 은폐 수풀 {#행동-은폐-수풀}
 
@@ -154,7 +154,7 @@
 
 그 위성에서 **하루 동안 한 마리 이상 나올 확률**입니다. 색이 진할수록 높고, 빈칸은 안 나옵니다.
 
-- 실내·외부는 일식 아님, 마감 첫날(D-3) 기준입니다. 마감이 가깝거나 일식이면 더 높습니다.
+- 실내·외부는 일식 (Eclipsed) 아님, 마감 첫날(D-3) 기준입니다. 마감이 가깝거나 일식이면 더 높습니다.
 - 몬스터를 죽이지 않았다고 보고 계산했습니다. ([시간대별 기대 스폰](../moons/forecast.md#계산-방법))
 - 희귀도와 시각별 뽑힐 확률은 각 몬스터 문서와 [위성](../moons/index.md) 문서에 있습니다.
 

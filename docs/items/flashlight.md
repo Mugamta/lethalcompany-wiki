@@ -1,6 +1,6 @@
-# 손전등 · 프로 손전등 (Flashlight)
+# 손전등 · 프로 손전등 (Flashlight · Pro-flashlight)
 
-**Flashlight** · 15 크레딧 / **Pro-flashlight** · 28 크레딧
+**Flashlight** · 15 크레딧 (Credits) / **Pro-flashlight** · 28 크레딧
 
 같은 스크립트(`FlashlightItem`)입니다. 밝기와 배터리만 다릅니다.
 
@@ -9,9 +9,9 @@
 | 항목 | 손전등 | 프로 손전등 |
 |---|---|---|
 | 가격 | 15 | 28 |
-| 무게 | 0 lb | 5 lb |
+| 무게 (Weight) | 0 lb | 5 lb |
 | 배터리 | 140초 | 300초 |
-| 전도성 | 없음 | 없음 |
+| 전도성 (Conductive) | 없음 | 없음 |
 | 최대 할인 | 80% | 80% |
 
 ## 조작
