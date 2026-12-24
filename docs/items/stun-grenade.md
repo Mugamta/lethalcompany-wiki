@@ -3,7 +3,7 @@
 **Stun grenade** · 30 크레딧 (Credits)
 
 던져서 터뜨리면 주변 몬스터를 기절시키고, 보는 사람의 눈을 멀게 합니다.
-수제 섬광탄 (Homemade flashbang)·부활절 달걀(폐기물)도 같은 스크립트(`StunGrenadeItem`)입니다. 단, 부활절 달걀 (Easter egg)은 **기절시키지 않습니다**. ([종류별 기절 시간](#종류별-기절-시간))
+폐기물인 수제 섬광탄 (Homemade flashbang)·부활절 달걀 (Easter egg)도 같은 스크립트(`StunGrenadeItem`)입니다. 단, 부활절 달걀은 **기절시키지 않습니다**. ([종류별 기절 시간](#종류별-기절-시간))
 
 ## 기본 정보
 
@@ -86,16 +86,15 @@
 
 ### 기절시킨 뒤 조심할 몬스터
 
-기절시킨 사람을 기억하는 몬스터가 있습니다. 잽건도 같습니다.
+기절시키면 반응이 달라지는 몬스터입니다. 잽건도 같습니다.
 
 | 몬스터 | 반응 |
 |---|---|
 | [브래컨](../creatures/bracken.md#기절분노) | 분노 수치 12 → 기절 (Stun)이 풀리면 거의 바로 분노 |
 | [광대](../creatures/jester.md#기절에-주의) | 태엽 감기 전이면 감기까지 남은 시간이 15배 빨리 줄어듦 |
-| [숲지기](../creatures/forest-keeper.md#감지추격) | 기절시킨 사람을 쫓음 |
+| [숲지기](../creatures/forest-keeper.md#감지추격) | 기절시킨 사람을 쫓음. 잡아먹던 중이면 그 사람을 놓음 ([잡아먹기](../creatures/forest-keeper.md#잡아먹기)) |
 | [거대 딱따구리](../creatures/giant-sapsucker.md#다른-몬스터) | 기절시킨 사람을 공격 대상으로 정함 |
 | [올가미 벼룩](../creatures/snare-flea.md#떼어-내기) | 달라붙어 있던 사람에게서 떨어짐 |
-| [숲지기](../creatures/forest-keeper.md#잡아먹기) | 잡아먹던 사람을 놓음 |
 
 ## 플레이어 눈부심
 
