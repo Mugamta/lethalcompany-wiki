@@ -61,7 +61,8 @@
 
 ### 몬스터별 통과 여부
 
-몬스터가 쓸 수 있는 영역은 프리팹의 영역 마스크(`NavMeshAgent` `m_WalkableMask`)에서 시작합니다. 거기에 `EnemyType.SizeLimit`으로 더 막습니다(`RoundManager.GetLayermaskForEnemySizeLimit`).
+몬스터가 쓸 수 있는 영역은 프리팹의 영역 마스크(`NavMeshAgent` `m_WalkableMask`)에서 시작합니다.
+거기에 `EnemyType.SizeLimit`으로 더 막습니다(`RoundManager.GetLayermaskForEnemySizeLimit`).
 
 - `SizeLimit` = MediumSpaces → `SmallSpace`, `MediumSpace` 둘 다 막힘
 - `SizeLimit` = SmallSpaces → `SmallSpace`만 막힘
