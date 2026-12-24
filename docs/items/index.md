@@ -12,26 +12,21 @@
 
 | 아이템 | 가격 | 무게(lb) | 배터리 | 전도성 (Conductive) | 최대 할인 |
 |---|--:|--:|---|:-:|--:|
-| [무전기](walkie-talkie.md) | 10 | 0 | 820초 (켠 동안) | | 80% |
-| [손전등](flashlight.md) | 15 | 0 | 140초 | | 80% |
-| [자물쇠 따개](lockpicker.md) | 20 | 11 | — | | 80% |
-| [제초제](weed-killer.md) | 20 | 0 | — | | 80% |
-| [프로 손전등](flashlight.md) | 28 | 5 | 300초 | | 80% |
-| [삽](shovel.md) | 30 | 14 | — | ✔ | 80% |
-| [섬광탄](stun-grenade.md) | 30 | 5 | — | | 80% |
-| [벨트 가방](belt-bag.md) | 45 | 16 | — | | 70% |
-| [스프레이 페인트](spray-paint.md) | 50 | 0 | — | | 80% |
-| [붐박스](boombox.md) | 60 | 16 | 350초 | | 80% |
-| [연장 사다리](extension-ladder.md) | 60 | 0 | — | ✔ | 60% |
-| [레이더 부스터](radar-booster.md) | 60 | 19 | — | ✔ | 80% |
-| [TZP 흡입제](tzp-inhalant.md) | 80 | 0 | — | ✔ | 80% |
-| [잽건](zap-gun.md) | 400 | 11 | 22초 (쏘는 동안) | ✔ | 80% |
-| [제트팩](jetpack.md) | 900 | 53 | 50초 | ✔ | 80% |
-
-??? note "영어 이름 (펼치기)"
-    Walkie-talkie, Flashlight, Lockpicker, Weed killer, Pro-flashlight, Shovel, Stun grenade,
-    Belt bag, Spray paint, Boombox, Extension ladder, Radar-booster, TZP-Inhalant, Zap gun, Jetpack
-    (표 순서대로)
+| [무전기](walkie-talkie.md) (Walkie-talkie) | 10 | 0 | 820초 (켠 동안) | | 80% |
+| [손전등](flashlight.md) (Flashlight) | 15 | 0 | 140초 | | 80% |
+| [자물쇠 따개](lockpicker.md) (Lockpicker) | 20 | 11 | — | | 80% |
+| [제초제](weed-killer.md) (Weed killer) | 20 | 0 | — | | 80% |
+| [프로 손전등](flashlight.md) (Pro-flashlight) | 28 | 5 | 300초 | | 80% |
+| [삽](shovel.md) (Shovel) | 30 | 14 | — | ✔ | 80% |
+| [섬광탄](stun-grenade.md) (Stun grenade) | 30 | 5 | — | | 80% |
+| [벨트 가방](belt-bag.md) (Belt bag) | 45 | 16 | — | | 70% |
+| [스프레이 페인트](spray-paint.md) (Spray paint) | 50 | 0 | — | | 80% |
+| [붐박스](boombox.md) (Boombox) | 60 | 16 | 350초 | | 80% |
+| [연장 사다리](extension-ladder.md) (Extension ladder) | 60 | 0 | — | ✔ | 60% |
+| [레이더 부스터](radar-booster.md) (Radar-booster) | 60 | 19 | — | ✔ | 80% |
+| [TZP 흡입제](tzp-inhalant.md) (TZP-Inhalant) | 80 | 0 | — | ✔ | 80% |
+| [잽건](zap-gun.md) (Zap gun) | 400 | 11 | 22초 (쏘는 동안) | ✔ | 80% |
+| [제트팩](jetpack.md) (Jetpack) | 900 | 53 | 50초 | ✔ | 80% |
 
 ## 열 설명
 
@@ -75,8 +70,9 @@
 !!! note "할인이 며칠씩 남는 이유"
     품목 수가 0으로 뽑힌 날은 **아무것도 바꾸지 않고** 끝납니다. 할인을 초기화하는 코드가 그 뒤에 있기 때문입니다.
     그래서 한번 붙은 할인은 **다음에 할인이 새로 뽑히는 날까지** 그대로 남습니다.
-    할인 목록은 세이브에 저장되지 않습니다. 세이브를 불러오거나 중간에 접속하면 그 시드로 새로 뽑기 때문에, 이어지던 할인은 사라질 수 있습니다.
-    중간에 들어온 사람은 호스트와 다른 할인을 볼 수도 있습니다.
+
+    - 할인 목록은 세이브에 저장되지 않습니다. 세이브를 불러오면 그 시드로 새로 뽑으므로, 이어지던 할인이 사라질 수 있습니다.
+    - 중간에 들어온 사람도 새로 뽑으므로, 호스트와 다른 할인을 볼 수 있습니다.
 
 ## 공통 규칙
 

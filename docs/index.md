@@ -8,7 +8,7 @@
 <div class="grid cards" markdown>
 
 - :material-rocket-launch: **[함선](ship/index.md)**
-  모니터, 단말기 (Terminal), 배터리 충전기, 문 유압장치, 순간이동기 (Teleporter), 회사 매입률 (Buying rate)·할당량 (Quota)·해고 (Fired), 배송
+  모니터, 터미널 (Terminal), 배터리 충전기, 문 유압장치, 순간이동기 (Teleporter), 회사 매입률 (Buying rate)·할당량 (Quota)·해고 (Fired), 배송
 - :material-earth: **[위성](moons/index.md)**
   위성별 몬스터 희귀도·파워 (Power level)·시간대별 스폰 확률, 폐기물 (Scrap) 목록, 스폰 규칙
 - :material-weather-lightning-rainy: **[기상](weather/index.md)**
@@ -37,7 +37,9 @@
 
 - **확인 시점**: 2026년 11월 최신 버전(Unity 2022.3.62f2). 업데이트로 바뀔 수 있습니다.
 - **바닐라 기준**: 모드 몬스터·아이템은 다루지 않습니다.
-- **이름**: 한국어 패치 이름을 따르고, 영어 이름을 괄호로 붙입니다. 자기 문서가 있는 것(몬스터·아이템·위성 등)은 그 문서 제목에만, 나머지 용어는 문서마다 처음 나올 때 붙입니다.
+- **이름**: 한국어 패치 이름을 따르고, 영어 이름을 괄호로 붙입니다.
+    - 자기 문서가 있는 것(몬스터·아이템·위성 등)은 그 문서 제목에만 붙입니다.
+    - 나머지 용어는 문서마다 처음 나올 때 붙입니다.
 
 ## 자주 쓰는 용어
 
