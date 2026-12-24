@@ -4,13 +4,14 @@
 
 ## 퍼짐
 
-- `GrowthTiles`: 감염된 방 목록(`tile`, `plantsInTile`, `eradicated`). RPC로 동기화됩니다.
-- 다음에 퍼질 후보 = 감염된 방의 문(`UsedDoorways[].ConnectedDoorway.Tile`)으로 이어진 미감염 방.
+- 감염된 방 목록(`GrowthTiles`)은 모든 클라이언트에 동기화됩니다. 방마다 식물 수와 "제초제로 없앴는지"를 기록합니다.
+- 다음에 퍼질 후보는 감염된 방과 **문으로 이어진**, 아직 감염되지 않은 방입니다.
+- 퍼지는 속도와 감염 확률은 [시체 증식종](cadaver-growths.md)에 있습니다.
 
 ## 감염 진행
 
-- `playerInfections[플레이어 번호]`: `infected`, `severe`, `infectionMeter`(0~1), `burstMeter`.
-- 각자 **자기 감염만** 계산하고 `SyncInfectionMeterRpc`로 팀원에게 알립니다. `burstMeter`는 본인만 압니다.
+- 사람마다 감염 여부, 중증 여부, 감염 수치(0~1), 발아 수치를 가집니다(`playerInfections`).
+- 각자 **자기 감염만** 계산하고 팀원에게 알립니다. 발아 수치(`burstMeter`)는 본인만 압니다.
 
 진행 배율:
 
