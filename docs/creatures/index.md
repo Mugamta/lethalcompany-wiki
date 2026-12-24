@@ -111,7 +111,7 @@
 - **[늪지 점액괴어](gunkfish.md)** (Backwater Gunkfish): 늪 (Quicksand)·물속에 위장. 1.5m 안 접근이나 맞으면 돌진
 - **[벙커 거미](bunker-spider.md)** (Bunker Spider): 거미줄을 치고 기다림. 시야 80°/15m
 - **[브래컨](bracken.md)** (Bracken): 가장 가까운 사람에게 몰래 접근. 들키면 피하고, 몰리거나 마주 노려보면 분노
-- **[비축 벌레](hoarding-bug.md)** (Hoarding Bug): 폐품 (Scrap)을 둥지에 모음. 둥지 물건을 들거나 가까이 있으면 분노
+- **[비축 벌레](hoarding-bug.md)** (Hoarding Bug): 폐기물 (Scrap)을 둥지에 모음. 둥지 물건을 들거나 가까이 있으면 분노
 - **[시체 증식종](cadaver-growths.md)** (Cadaver Growths): 방을 따라 퍼지며 식물이 있는 방 안의 플레이어를 감염
 - **[맨이터](maneater.md)** (Maneater): 아기는 울며 관찰, 자라면 성체가 되어 추격
 - **[썸퍼](thumper.md)** (Thumper): 시야 55°/60m에 보이면 추격, 직선에서 빨라짐
@@ -126,7 +126,7 @@
 
 ### 외부 {#행동-외부}
 
-- **[개코 매](baboon-hawk.md)** (Baboon Hawk): 무리 지어 다니며 폐품을 둥지로 가져감. 위협도에 따라 위협·공격
+- **[개코 매](baboon-hawk.md)** (Baboon Hawk): 무리 지어 다니며 폐기물을 둥지로 가져감. 위협도에 따라 위협·공격
 - **[눈 없는 개](eyeless-dog.md)** (Eyeless Dog): 소리만 들음. 걷기 7.2m·달리기 10.8m 안이면 바로 분노
 - **[숲지기](forest-keeper.md)** (Forest Keeper): 시야 50°/70m. 보이는 동안 게이지가 차면 추격
 - **[올드 버드](old-bird.md)** (Old Bird): 시야 안 대상을 추적, 화염·미사일. 코어를 뽑으면 둥지마다 깨어남
