@@ -85,7 +85,12 @@ Cause of death: Mauling
 !!! warning "조각 시체(9번)는 주울 수 없음"
     거대 딱따구리에게 죽으면 시체 대신 조각만 흩어집니다. 이 프리팹에는 `DeadBodyInfo`도, 스캔 노드도, 주울 수 있는 물건(`RagdollGrabbableObject`)도 없습니다.
     그래서 **스캔도, 회수도 안 되고**, [사망 벌금](../ship/economy.md#사망-벌금)은 시체를 못 가져온 것(20%)으로 칩니다.
-    (코드로 본 것, 게임 안 확인 안 됨)
+
+    - 딱따구리 쪼기는 시체 모양 9번으로 피해를 줍니다(`GiantKiwiAI`: `DamagePlayer(10, …, Stabbing, 9)`).
+    - `SpawnDeadBody`는 9번을 따로 처리합니다. `DeadBodyInfo`가 없으면 이름·사망 원인을 적지 않고, 플레이어의 시체(`deadBody`)로도 등록하지 않습니다.
+    - 벌금은 함선 안에 있는 `DeadBodyInfo`만 회수로 셉니다(`StartOfRound.GetBodiesInShip`).
+
+    코드로 확인했고, 게임 안에서는 확인하지 않았습니다.
 
 ### 원인 + 모양으로 범인 좁히기
 
