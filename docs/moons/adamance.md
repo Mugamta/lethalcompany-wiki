@@ -18,6 +18,7 @@
 | 최대 파워 (실내 / 외부 / 주간) | 13 / 11 / 20 |
 | 다양성 파워 (실내 / 외부) | 12 / 4 |
 | 스폰 수 흔들림 (실내 / 주간) | ±3 / ±8 |
+| 실내 첫 몬스터 | [시체 증식종](../creatures/cadaver-growths.md) (Cadaver Growths) · [항상](spawning.md#애더먼스의-첫-몬스터는-정해져-있음) |
 | 은폐 수풀 | 생길 수 있음 |
 
 ## 시간대별 스폰 수 곡선
@@ -38,25 +39,26 @@
 ## 실내 몬스터
 
 !!! warning "첫 몬스터는 항상 시체 증식종"
-    이 위성에서는 실내에 처음 나오는 몬스터가 **항상 시체 증식종**이고, 늦어도 08시쯤 나옵니다.
-    아래 확률은 두 번째 몬스터부터 맞습니다. 시체 증식종은 최대 1마리라 그 뒤로는 안 나옵니다.
-    ([몬스터 스폰](spawning.md#애더먼스의-첫-몬스터는-정해져-있음))
+    이 위성에서는 실내에 처음 나오는 몬스터가 **항상 시체 증식종**이고, 늦어도 08시쯤 나옵니다. ([몬스터 스폰](spawning.md#애더먼스의-첫-몬스터는-정해져-있음))
+
+    - 시체 증식종은 최대 1마리라 첫 마리(100%) 뒤로는 0%입니다.
+    - 나머지 몬스터의 %는 **두 번째 마리부터**의 확률입니다.
 
 | 몬스터 | 희귀도 | 파워 | 최대 | 06시 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| [시체 증식종](../creatures/cadaver-growths.md) (Cadaver Growths) | 200 | 2 | 1 | 39% | 40% | 39% | 39% | 38% | 37% | 36% | 33% | 27% |
-| [벙커 거미](../creatures/bunker-spider.md) (Bunker Spider) | 61 | 2 | 1 | 12% | 12% | 12% | 12% | 12% | 12% | 13% | 13% | 15% |
-| [올가미 벼룩](../creatures/snare-flea.md) (Snare Flea) | 41 | 1 | 4 | 8% | 8% | 8% | 8% | 8% | 8% | 8% | 9% | 10% |
-| [비축 벌레](../creatures/hoarding-bug.md) (Hoarding Bug) | 41 | 1 | 10 | 8% | 8% | 8% | 8% | 8% | 8% | 8% | 9% | 10% |
-| [하이그로디어](../creatures/hygrodere.md) (Hygrodere) | 36 | 1 | 2 | 7% | 7% | 7% | 7% | 7% | 7% | 7% | 8% | 8% |
-| [브래컨](../creatures/bracken.md) (Bracken) | 33 | 3 | 1 | 3% | 3% | 3% | 4% | 5% | 6% | 6% | 7% | 8% |
-| [포자 도마뱀](../creatures/spore-lizard.md) (Spore Lizard) | 33 | 1 | 2 | 6% | 7% | 7% | 7% | 7% | 7% | 7% | 7% | 8% |
-| [썸퍼](../creatures/thumper.md) (Thumper) | 27 | 3 | 4 | 5% | 5% | 5% | 5% | 5% | 5% | 5% | 6% | 6% |
-| [코일헤드](../creatures/coil-head.md) (Coil-Head) | 17 | 1 | 5 | 3% | 3% | 3% | 3% | 3% | 3% | 4% | 4% | 4% |
-| [늪지 점액괴어](../creatures/gunkfish.md) (Backwater Gunkfish) | 17 | 0.5 | 6 | 3% | 3% | 3% | 3% | 3% | 3% | 3% | 3% | 3% |
-| [이발사](../creatures/barber.md) (Barber) | 14 | 1 | 1 | 3% | 2% | 2% | 1% | 1% | 0% | 0% | 0% | 0% |
-| [맨이터](../creatures/maneater.md) (Maneater) | 5 | 2 | 1 | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% |
-| [호두까기 인형](../creatures/nutcracker.md) (Nutcracker) | 2 | 1 | 10 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| [시체 증식종](../creatures/cadaver-growths.md) (Cadaver Growths) | 200 | 2 | 1 | 100% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
+| [벙커 거미](../creatures/bunker-spider.md) (Bunker Spider) | 61 | 2 | 1 | 20% | 20% | 20% | 20% | 20% | 20% | 20% | 20% | 20% |
+| [올가미 벼룩](../creatures/snare-flea.md) (Snare Flea) | 41 | 1 | 4 | 13% | 13% | 13% | 13% | 13% | 13% | 13% | 13% | 13% |
+| [비축 벌레](../creatures/hoarding-bug.md) (Hoarding Bug) | 41 | 1 | 10 | 13% | 13% | 13% | 13% | 13% | 13% | 13% | 13% | 13% |
+| [하이그로디어](../creatures/hygrodere.md) (Hygrodere) | 36 | 1 | 2 | 12% | 11% | 11% | 11% | 11% | 11% | 11% | 11% | 11% |
+| [브래컨](../creatures/bracken.md) (Bracken) | 33 | 3 | 1 | 5% | 5% | 6% | 7% | 9% | 10% | 10% | 10% | 10% |
+| [포자 도마뱀](../creatures/spore-lizard.md) (Spore Lizard) | 33 | 1 | 2 | 11% | 11% | 11% | 11% | 11% | 11% | 11% | 11% | 11% |
+| [썸퍼](../creatures/thumper.md) (Thumper) | 27 | 3 | 4 | 8% | 9% | 9% | 8% | 8% | 8% | 8% | 8% | 8% |
+| [코일헤드](../creatures/coil-head.md) (Coil-Head) | 17 | 1 | 5 | 6% | 6% | 6% | 6% | 5% | 5% | 5% | 6% | 6% |
+| [늪지 점액괴어](../creatures/gunkfish.md) (Backwater Gunkfish) | 17 | 0.5 | 6 | 6% | 6% | 6% | 5% | 5% | 5% | 5% | 5% | 4% |
+| [이발사](../creatures/barber.md) (Barber) | 14 | 1 | 1 | 5% | 4% | 3% | 2% | 1% | 1% | 0% | 0% | 0% |
+| [맨이터](../creatures/maneater.md) (Maneater) | 5 | 2 | 1 | 2% | 2% | 2% | 2% | 2% | 2% | 2% | 2% | 2% |
+| [호두까기 인형](../creatures/nutcracker.md) (Nutcracker) | 2 | 1 | 10 | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% | 1% |
 | [가면 쓴 사람](../creatures/masked.md) (Masked) | 2 | 1 | 10 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | [유령 소녀](../creatures/ghost-girl.md) (Ghost Girl) | 1 | 2 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |
 | [광대](../creatures/jester.md) (Jester) | 1 | 3 | 1 | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% | 0% |

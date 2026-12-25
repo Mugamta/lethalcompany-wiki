@@ -75,8 +75,12 @@ for row in table_rows(section(index_text, r"^## 시간대")):
 
 # 위성별 희귀도·뽑힐 확률
 SPAWN = {}  # 몬스터 이름 -> {"kind":..., "moons": [(slug, rarity, [%...]), ...]}
+FIRST = {}  # 위성 -> 항상 먼저 나오는 실내 몬스터 이름 (기본 정보의 '실내 첫 몬스터')
 for slug, _, _ in MOONS:
     t = (DOCS / "moons" / f"{slug}.md").read_text(encoding="utf-8")
+    for row in table_rows(section(t, r"^## 기본 정보")):
+        if row[0] == "실내 첫 몬스터":
+            FIRST[slug] = strip_link(row[1]).split(" · ")[0]
     for kind, title, _ in KINDS:
         for row in table_rows(section(t, title)):
             if row[0] == "몬스터":
@@ -126,6 +130,11 @@ def int_range(vals):
     if lo == hi:
         return f"{lo}%"
     return f"{lo} ~ {hi}%"
+
+
+def pick_cell(slug, name, vals):
+    """'한 번 뽑을 때' 칸. 항상 먼저 나오는 몬스터는 확률로 뽑히지 않으므로 따로 적는다."""
+    return "첫 마리로 항상" if FIRST.get(slug) == name else int_range(vals)
 
 
 def heat(p, day=False):
@@ -179,7 +188,7 @@ def odds_section(name):
                 ecl_s = pct_range(e3, e0)
             else:
                 ecl_s = "일식 없음"
-            out.append(f"| {moon_link(slug)} | {pct_range(n3, n0)} | {ecl_s} | {int_range(p)} | {rar} |")
+            out.append(f"| {moon_link(slug)} | {pct_range(n3, n0)} | {ecl_s} | {pick_cell(slug, name, p)} | {rar} |")
 
     # 시각별로 이미 나왔을 확률 (평상시, 마감 첫날)
     hours = chance(moons[0][0], kind, "normal-3", name)[0]
