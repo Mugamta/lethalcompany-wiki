@@ -7,6 +7,8 @@
 
 <div class="grid cards" markdown>
 
+- :material-dice-multiple: **[랜덤 같지만 규칙이 있는 것들](hidden-rules.md)**
+  운처럼 보이지만 알고 있으면 피하거나 이용할 수 있는 규칙 모음
 - :material-rocket-launch: **[함선](ship/index.md)**
   모니터, 터미널 (Terminal), 배터리 충전기, 문 유압장치, 순간이동기 (Teleporter), 회사 매입률 (Buying rate)·할당량 (Quota)·해고 (Fired), 배송
 - :material-earth: **[위성](moons/index.md)**
