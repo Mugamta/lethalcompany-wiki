@@ -66,7 +66,7 @@
 [애더먼스](../moons/adamance.md)에서는 실내에 처음 나오는 몬스터가 **항상 시체 증식종**이고, 늦어도 **08시쯤** 나옵니다.
 
 - 이유는 [몬스터 스폰](../moons/spawning.md#애더먼스의-첫-몬스터는-정해져-있음)에 있습니다. 코드와 에셋으로 확인했고, 게임 안에서는 확인하지 않았습니다.
-- 아래 표의 애더먼스 값(98%, 14시부터 나옴)은 이 규칙을 **반영하지 않은 계산**입니다. 실제로는 아침부터 100%라고 보세요.
+- 최대 1마리라 하루에 더 나오지는 않습니다.
 - 일찍 나오는 만큼 퍼질 시간이 깁니다. [제초제](../items/weed-killer.md)를 챙기거나, 늦기 전에 나오는 것이 좋습니다.
 
 ## 등장 확률
@@ -78,7 +78,7 @@
 
 | 위성 | 하루 동안 | 하루 동안 (일식) | 한 번 뽑을 때 | 희귀도 |
 |---|--:|--:|--:|--:|
-| [애더먼스](../moons/adamance.md) | 98% | 99% | 27 ~ 40% | 200 |
+| [애더먼스](../moons/adamance.md) | 100% | 100% | 첫 마리로 항상 | 200 |
 | [다인](../moons/dine.md) | 54 ~ 55% | 58% | 7 ~ 13% | 12 |
 | [아터피스](../moons/artifice.md) | 17 ~ 20% | 23 ~ 24% | 2 ~ 3% | 34 |
 | [렌드](../moons/rend.md) | 8% | 10% | 1 ~ 2% | 6 |
@@ -89,7 +89,7 @@
 
 | 위성 | 06시 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
-| [애더먼스](../moons/adamance.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.21">4%</span> | <span class="lc-heat" style="--p:0.39">16%</span> | <span class="lc-heat" style="--p:0.68">46%</span> | <span class="lc-heat" style="--p:0.99">98%</span> | <span class="lc-heat" style="--p:0.99">98%</span> |
+| [애더먼스](../moons/adamance.md) | <span class="lc-heat" style="--p:1.00">100%</span> | <span class="lc-heat" style="--p:1.00">100%</span> | <span class="lc-heat" style="--p:1.00">100%</span> | <span class="lc-heat" style="--p:1.00">100%</span> | <span class="lc-heat" style="--p:1.00">100%</span> | <span class="lc-heat" style="--p:1.00">100%</span> | <span class="lc-heat" style="--p:1.00">100%</span> | <span class="lc-heat" style="--p:1.00">100%</span> | <span class="lc-heat" style="--p:1.00">100%</span> |
 | [다인](../moons/dine.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.25">6%</span> | <span class="lc-heat" style="--p:0.30">9%</span> | <span class="lc-heat" style="--p:0.38">14%</span> | <span class="lc-heat" style="--p:0.52">27%</span> | <span class="lc-heat" style="--p:0.67">45%</span> | <span class="lc-heat" style="--p:0.73">53%</span> | <span class="lc-heat" style="--p:0.73">54%</span> | <span class="lc-heat" style="--p:0.73">54%</span> |
 | [아터피스](../moons/artifice.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.07">0%</span> | <span class="lc-heat" style="--p:0.13">2%</span> | <span class="lc-heat" style="--p:0.19">4%</span> | <span class="lc-heat" style="--p:0.28">8%</span> | <span class="lc-heat" style="--p:0.35">12%</span> | <span class="lc-heat" style="--p:0.39">16%</span> | <span class="lc-heat" style="--p:0.41">17%</span> |
 | [렌드](../moons/rend.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.03">1% 미만</span> | <span class="lc-heat" style="--p:0.10">1%</span> | <span class="lc-heat" style="--p:0.14">2%</span> | <span class="lc-heat" style="--p:0.19">4%</span> | <span class="lc-heat" style="--p:0.24">6%</span> | <span class="lc-heat" style="--p:0.27">7%</span> | <span class="lc-heat" style="--p:0.28">8%</span> | <span class="lc-heat" style="--p:0.28">8%</span> |

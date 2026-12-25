@@ -70,7 +70,7 @@
 | 위성 | 하루 동안 | 하루 동안 (일식) | 한 번 뽑을 때 | 희귀도 |
 |---|--:|--:|--:|--:|
 | [마치](../moons/march.md) | 83 ~ 84% | 84% | 18 ~ 19% | 64 |
-| [애더먼스](../moons/adamance.md) | 82% | 83 ~ 84% | 12 ~ 15% | 61 |
+| [애더먼스](../moons/adamance.md) | 81% | 83% | 20% | 61 |
 | [오펜스](../moons/offense.md) | 79 ~ 80% | 80% | 19% | 46 |
 | [타이탄](../moons/titan.md) | 75% | 76% | 10 ~ 11% | 59 |
 | [어슈어런스](../moons/assurance.md) | 60 ~ 61% | 61% | 20% | 69 |
@@ -88,7 +88,7 @@
 | 위성 | 06시 | 08시 | 10시 | 12시 | 14시 | 16시 | 18시 | 20시 | 22시 |
 |---|--:|--:|--:|--:|--:|--:|--:|--:|--:|
 | [마치](../moons/march.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.09">1%</span> | <span class="lc-heat" style="--p:0.24">6%</span> | <span class="lc-heat" style="--p:0.43">19%</span> | <span class="lc-heat" style="--p:0.64">41%</span> | <span class="lc-heat" style="--p:0.81">65%</span> | <span class="lc-heat" style="--p:0.90">81%</span> | <span class="lc-heat" style="--p:0.91">84%</span> | <span class="lc-heat" style="--p:0.91">84%</span> |
-| [애더먼스](../moons/adamance.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.13">2%</span> | <span class="lc-heat" style="--p:0.24">6%</span> | <span class="lc-heat" style="--p:0.47">22%</span> | <span class="lc-heat" style="--p:0.89">79%</span> | <span class="lc-heat" style="--p:0.90">82%</span> |
+| [애더먼스](../moons/adamance.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.14">2%</span> | <span class="lc-heat" style="--p:0.28">8%</span> | <span class="lc-heat" style="--p:0.53">29%</span> | <span class="lc-heat" style="--p:0.90">80%</span> | <span class="lc-heat" style="--p:0.90">81%</span> |
 | [오펜스](../moons/offense.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.23">5%</span> | <span class="lc-heat" style="--p:0.50">25%</span> | <span class="lc-heat" style="--p:0.74">55%</span> | <span class="lc-heat" style="--p:0.87">75%</span> | <span class="lc-heat" style="--p:0.89">80%</span> | <span class="lc-heat" style="--p:0.89">80%</span> | <span class="lc-heat" style="--p:0.89">80%</span> |
 | [타이탄](../moons/titan.md) | <span class="lc-heat" style="--p:0.00">0%</span> | <span class="lc-heat" style="--p:0.26">7%</span> | <span class="lc-heat" style="--p:0.47">22%</span> | <span class="lc-heat" style="--p:0.66">44%</span> | <span class="lc-heat" style="--p:0.80">64%</span> | <span class="lc-heat" style="--p:0.86">74%</span> | <span class="lc-heat" style="--p:0.86">75%</span> | <span class="lc-heat" style="--p:0.86">75%</span> | <span class="lc-heat" style="--p:0.86">75%</span> |
 | [어슈어런스](../moons/assurance.md) | <span class="lc-heat" style="--p:0.27">7%</span> | <span class="lc-heat" style="--p:0.40">16%</span> | <span class="lc-heat" style="--p:0.51">26%</span> | <span class="lc-heat" style="--p:0.61">38%</span> | <span class="lc-heat" style="--p:0.69">47%</span> | <span class="lc-heat" style="--p:0.74">55%</span> | <span class="lc-heat" style="--p:0.77">59%</span> | <span class="lc-heat" style="--p:0.78">60%</span> | <span class="lc-heat" style="--p:0.78">60%</span> |
