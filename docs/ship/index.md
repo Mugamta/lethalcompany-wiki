@@ -173,6 +173,7 @@
 | `eject` | 궤도에서 스스로 해고 (호스트만, [해고](economy.md#할당량을-못-채우면-해고)) |
 | `transmit [내용]` | 신호 해석기 (Signal translator)로 모두의 화면에 글자 띄우기 (아래) |
 | `bestiary` | 스캔한 생명체 목록 |
+| `sigurd` | 주운 [시구르드의 기록](../moons/index.md#시구르드의-기록) 목록. `view [제목의 첫 단어]`로 읽기 |
 | `storage` | 창고에 넣은 함선 장식 |
 
 **코드로 함정 끄기** ([함정](../traps/index.md#터미널-코드로-끄기))

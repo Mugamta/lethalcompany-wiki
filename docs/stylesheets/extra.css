@@ -129,7 +129,7 @@
 .sf-filters { display: flex; flex-wrap: wrap; gap: 0.6rem 1rem; align-items: center; margin: 0.6rem 0; }
 .sf-control { display: inline-flex; gap: 0.4rem; align-items: center; font-size: 0.75rem; }
 .sf-control-label { color: var(--sf-text-2); }
-.sf-control select {
+.sf-control select, .sf-control input {
   font: inherit; color: var(--sf-text); background: var(--sf-surface);
   border: 1px solid var(--sf-line); border-radius: 4px; padding: 0.2rem 0.4rem;
 }
@@ -170,6 +170,8 @@
 .sf-tip-sub { color: var(--sf-text-2); }
 .md-typeset .sf-table-title { margin-top: 1.6em; }
 .sf-table-wrap { overflow-x: auto; }
+.sf-columns { display: flex; flex-wrap: wrap; gap: 0 1.6rem; align-items: flex-start; }
+.sf-columns > div { max-width: 100%; }
 .md-typeset table.sf-table { display: table; font-size: 0.68rem; border-collapse: separate; border-spacing: 2px; }
 .md-typeset .sf-table th, .md-typeset .sf-table td { padding: 0.25rem 0.45rem; text-align: right; border: none; }
 .md-typeset .sf-table th:first-child, .md-typeset .sf-table .sf-name { text-align: left; white-space: nowrap; }

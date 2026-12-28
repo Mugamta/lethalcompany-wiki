@@ -86,6 +86,7 @@ nav:
       - moons/index.md
       - 몬스터 스폰 규칙: moons/spawning.md
       - 시간대별 기대 스폰: moons/forecast.md
+      - 시드로 그날 알아내기: moons/seed.md
       - 행성별:
           - 41-익스페리멘테이션: moons/experimentation.md
           - 220-어슈어런스: moons/assurance.md
